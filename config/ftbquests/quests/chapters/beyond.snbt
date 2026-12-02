@@ -1,0 +1,58 @@
+{
+	id: "70F96FD104FE5579"
+	filename: "beyond"
+	group: ""
+	order_index: 2
+	default_quest_shape: ""
+	quest_links: []
+	quests: [
+		{
+			id: "5D13874D8F9DFA92"
+			x: 0.0d
+			y: -1.0d
+			dependencies: ["54548278824F61F1"]
+			tasks: [{ id: "6702086F17D887B2" type: "item" item: { count: 1 id: "ae2:certus_quartz_crystal" } }]
+			rewards: [{ id: "40EFBB4CE2C68BB6" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "3DCE950B7BEBA36F"
+			x: 2.0d
+			y: -1.0d
+			dependencies: ["5D13874D8F9DFA92"]
+			tasks: [{ id: "5C6DF5DE2D822158" type: "item" item: { count: 1 id: "ae2:inscriber" } }]
+			rewards: [{ id: "2D6EECA09AD7070C" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "09392AE1BC2A3931"
+			x: 4.0d
+			y: -1.0d
+			dependencies: ["3DCE950B7BEBA36F"]
+			tasks: [{ id: "196487879F7FF413" type: "item" item: { count: 1 id: "ae2:crafting_terminal" } }]
+			rewards: [{ id: "5235DA2D6DD62B91" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "4353B5470EE8F298"
+			x: 0.0d
+			y: 1.0d
+			dependencies: ["54548278824F61F1"]
+			tasks: [{ id: "0817E7C9ADF1590C" type: "item" item: { count: 1 id: "mekanism:metallurgic_infuser" } }]
+			rewards: [{ id: "07545E42DD629E88" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "0BBE7B568D7743EB"
+			x: 2.0d
+			y: 1.0d
+			dependencies: ["4353B5470EE8F298"]
+			tasks: [{ id: "1012A367D080EFFC" type: "item" item: { count: 1 id: "mekanism:steel_casing" } }]
+			rewards: [{ id: "73492F13C57B716C" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "358DBF15A656AE20"
+			x: 4.0d
+			y: 1.0d
+			dependencies: ["0BBE7B568D7743EB"]
+			tasks: [{ id: "5AA3F2C72E07D923" type: "item" item: { count: 1 id: "mekanism:digital_miner" } }]
+			rewards: [{ id: "0B642D8976C5AF3F" type: "xp_levels" xp_levels: 2 }]
+		}
+	]
+}

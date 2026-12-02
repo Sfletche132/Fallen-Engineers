@@ -1,0 +1,55 @@
+{
+	chapter.50FEEFA46FFF7746.title: "The Path"
+	quest.23791869C753428B.title: "Welcome"
+	quest.23791869C753428B.quest_desc: ["Fight, learn magic, build factories. Tick this to begin."]
+	quest.3AF856B7E9B3C9CC.title: "A Real Weapon"
+	quest.3AF856B7E9B3C9CC.quest_desc: ["Craft an iron tachi."]
+	quest.6D5D643B89FF17D8.title: "First Spellbook"
+	quest.6D5D643B89FF17D8.quest_desc: ["Magic starts here."]
+	quest.567BED689E359D40.title: "Ferrous Wroughtnaut"
+	quest.567BED689E359D40.quest_desc: ["Strike when its axe is stuck."]
+	quest.7F9609DF3CE4F878.title: "Inscription Table"
+	quest.7F9609DF3CE4F878.quest_desc: ["Put spells into your book."]
+	quest.6CCB44FE32888962.title: "Frostmaw"
+	quest.6CCB44FE32888962.quest_desc: ["A sleeping giant of the snow."]
+	quest.17B4E4DFEDECFCB0.title: "Umvuthi"
+	quest.17B4E4DFEDECFCB0.quest_desc: ["The sun chief of the savanna."]
+	quest.0051297881B2C121.title: "The Dead King"
+	quest.0051297881B2C121.quest_desc: ["Bring your best spells."]
+	quest.5DA4ACCC8EDBEA41.title: "Netherite Monstrosity"
+	quest.5DA4ACCC8EDBEA41.quest_desc: ["Deep in the Nether."]
+	quest.4A68075717C53591.title: "Ignis"
+	quest.4A68075717C53591.quest_desc: ["Keeper of the burning arena."]
+	quest.6A94B0D67B1B75B7.title: "Ender Guardian"
+	quest.6A94B0D67B1B75B7.quest_desc: ["Waiting beyond the End."]
+	quest.21CBA637AB312EFB.title: "The Harbinger"
+	quest.21CBA637AB312EFB.quest_desc: ["The final test, for now."]
+	chapter.1A07A3584E9A9D3C.title: "The Workshop"
+	quest.210625ECF98DC30F.title: "Andesite Alloy"
+	quest.210625ECF98DC30F.quest_desc: ["The base of everything Create."]
+	quest.0E5D215BB2D336EA.title: "Rotation"
+	quest.0E5D215BB2D336EA.quest_desc: ["Free power from water."]
+	quest.46A24390F82ABD8C.title: "Press"
+	quest.46A24390F82ABD8C.quest_desc: ["Flatten things into sheets."]
+	quest.197DF13E70DA0C06.title: "Mixer"
+	quest.197DF13E70DA0C06.quest_desc: ["Alloys and more."]
+	quest.542F4F6916343D21.title: "Brass"
+	quest.542F4F6916343D21.quest_desc: ["The next tier."]
+	quest.54548278824F61F1.title: "Precision Mechanism"
+	quest.54548278824F61F1.quest_desc: ["Your first assembly line."]
+	quest.2311FE438B5E96DA.title: "Automation"
+	quest.2311FE438B5E96DA.quest_desc: ["Let the factory move its own items."]
+	chapter.70F96FD104FE5579.title: "Beyond the Workshop"
+	quest.5D13874D8F9DFA92.title: "Certus Quartz"
+	quest.5D13874D8F9DFA92.quest_desc: ["Start of digital storage."]
+	quest.3DCE950B7BEBA36F.title: "Inscriber"
+	quest.3DCE950B7BEBA36F.quest_desc: ["Make processors."]
+	quest.09392AE1BC2A3931.title: "Crafting Terminal"
+	quest.09392AE1BC2A3931.quest_desc: ["All your items in one place."]
+	quest.4353B5470EE8F298.title: "Metallurgic Infuser"
+	quest.4353B5470EE8F298.quest_desc: ["Start of Mekanism."]
+	quest.0BBE7B568D7743EB.title: "Steel Casing"
+	quest.0BBE7B568D7743EB.quest_desc: ["The frame of bigger machines."]
+	quest.358DBF15A656AE20.title: "Digital Miner"
+	quest.358DBF15A656AE20.quest_desc: ["Mining without a pickaxe."]
+}

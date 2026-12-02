@@ -1,0 +1,66 @@
+{
+	id: "1A07A3584E9A9D3C"
+	filename: "workshop"
+	group: ""
+	order_index: 1
+	default_quest_shape: ""
+	quest_links: []
+	quests: [
+		{
+			id: "210625ECF98DC30F"
+			x: 0.0d
+			y: 0.0d
+			dependencies: []
+			tasks: [{ id: "303EE6640FA06F82" type: "item" item: { count: 1 id: "create:andesite_alloy" } }]
+			rewards: [{ id: "7662384B58BD142A" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "0E5D215BB2D336EA"
+			x: 2.0d
+			y: 0.0d
+			dependencies: ["210625ECF98DC30F"]
+			tasks: [{ id: "4942A9C2519CCAD2" type: "item" item: { count: 1 id: "create:water_wheel" } }]
+			rewards: [{ id: "3867FC45E982F3B6" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "46A24390F82ABD8C"
+			x: 4.0d
+			y: -1.0d
+			dependencies: ["0E5D215BB2D336EA"]
+			tasks: [{ id: "36578BB1ED2C8B66" type: "item" item: { count: 1 id: "create:mechanical_press" } }]
+			rewards: [{ id: "49A9E727020FA7C8" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "197DF13E70DA0C06"
+			x: 4.0d
+			y: 1.0d
+			dependencies: ["0E5D215BB2D336EA"]
+			tasks: [{ id: "6ECC6C8E718976F3" type: "item" item: { count: 1 id: "create:mechanical_mixer" } }]
+			rewards: [{ id: "2937BC95E51C0F99" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "542F4F6916343D21"
+			x: 6.0d
+			y: 0.0d
+			dependencies: ["46A24390F82ABD8C" "197DF13E70DA0C06"]
+			tasks: [{ id: "1DAE28FBE3E6B3D6" type: "item" item: { count: 1 id: "create:brass_ingot" } }]
+			rewards: [{ id: "4E737FD9A27CDE9F" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "54548278824F61F1"
+			x: 8.0d
+			y: 0.0d
+			dependencies: ["542F4F6916343D21"]
+			tasks: [{ id: "4E68575573D0BCB1" type: "item" item: { count: 1 id: "create:precision_mechanism" } }]
+			rewards: [{ id: "7C16E846981CC34C" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "2311FE438B5E96DA"
+			x: 10.0d
+			y: 0.0d
+			dependencies: ["54548278824F61F1"]
+			tasks: [{ id: "4D967310D697F25F" type: "item" item: { count: 1 id: "create:mechanical_arm" } }]
+			rewards: [{ id: "5439A3A46390DCDE" type: "xp_levels" xp_levels: 2 }]
+		}
+	]
+}
