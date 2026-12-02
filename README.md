@@ -15,7 +15,7 @@ Pack URL (works once the repo is public on GitHub):
 Mods update on every launch.
 
 ## Server setup
-Needs Java 21 and about 8 GB of RAM.
+Needs Java 21 and about 8 GB of RAM. Open TCP 25565 (game) and UDP 24454 (voice chat).
 1. Download the [NeoForge 21.1.268 installer](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar) and run `java -jar neoforge-21.1.268-installer.jar --installServer` in an empty folder.
 2. Put the bootstrap jar there and, before each start, run:
    `java -jar packwiz-installer-bootstrap.jar -g -s server <pack URL>`
@@ -26,4 +26,4 @@ A NeoForge version change in the pack does not update the server; rerun step 1.
 
 ## Editing the pack
 `packwiz mr add <slug>`, `packwiz update --all`, `packwiz refresh` after hand edits, then commit and push.
-Check a new mod's required libraries: Modrinth's dependency list can be incomplete.
+Test-launch after adding a mod: Modrinth's dependency list can be incomplete.
