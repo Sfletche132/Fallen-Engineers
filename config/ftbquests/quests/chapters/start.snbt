@@ -1,0 +1,74 @@
+{
+	id: "1CE4EAE5C8575E5D"
+	filename: "start"
+	group: ""
+	order_index: 0
+	default_quest_shape: ""
+	quest_links: []
+	quests: [
+		{
+			id: "23791869C753428B"
+			x: 0.0d
+			y: 0.0d
+			dependencies: []
+			tasks: [{ id: "710528FB555045FA" type: "checkmark" }]
+			rewards: [{ id: "30B26856B8B25CC6" type: "xp_levels" xp_levels: 1 }]
+		}
+		{
+			id: "42FD0C37137E34B1"
+			x: 2.0d
+			y: -1.0d
+			dependencies: ["23791869C753428B"]
+			tasks: [{ id: "3AA88E3F5A7B3619" type: "item" item: { count: 1 id: "travelersbackpack:standard" } }]
+			rewards: [{ id: "3274592D101F928F" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "00249A7794AAFE09"
+			x: 2.0d
+			y: 0.0d
+			dependencies: ["23791869C753428B"]
+			tasks: [{ id: "044CEA4253BE336D" type: "item" item: { count: 1 id: "minecraft:campfire" } }]
+			rewards: [{ id: "7FC7E9EC5404B805" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "2DA82ABB442FEA4B"
+			x: 2.0d
+			y: 1.0d
+			dependencies: ["23791869C753428B"]
+			tasks: [{ id: "094185796D1E06CF" type: "item" item: { count: 1 id: "minecraft:iron_chestplate" } }]
+			rewards: [{ id: "692E4C0E678314E2" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "22D780435DFA7E12"
+			x: 4.0d
+			y: -1.0d
+			dependencies: ["42FD0C37137E34B1"]
+			tasks: [{ id: "3449D5D333DC1380" type: "item" item: { count: 1 id: "crafting_on_a_stick:crafting_table" } }]
+			rewards: [{ id: "76B2B58A963D77DF" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "202271160A17AA8B"
+			x: 4.0d
+			y: 0.0d
+			dependencies: ["00249A7794AAFE09"]
+			tasks: [{ id: "14A3B7DB1C66C878" type: "item" item: { count: 1 id: "naturescompass:naturescompass" } }]
+			rewards: [{ id: "4BBFDE52C8B1C842" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "2BC1B65B59E278EC"
+			x: 6.0d
+			y: 0.0d
+			dependencies: ["202271160A17AA8B"]
+			tasks: [{ id: "24F863D93D26E07B" type: "item" item: { count: 1 id: "explorerscompass:explorerscompass" } }]
+			rewards: [{ id: "780CBC5AE8981F26" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "642CAFC271AFF41B"
+			x: 8.0d
+			y: 0.0d
+			dependencies: ["2BC1B65B59E278EC"]
+			tasks: [{ id: "2D56E47662568A9C" type: "item" item: { count: 1 id: "waystones:waystone" } }]
+			rewards: [{ id: "0A001567827B3766" type: "xp_levels" xp_levels: 2 }]
+		}
+	]
+}

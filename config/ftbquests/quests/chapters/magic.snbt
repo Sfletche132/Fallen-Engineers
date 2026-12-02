@@ -1,0 +1,66 @@
+{
+	id: "1E3F405735D3140E"
+	filename: "magic"
+	group: ""
+	order_index: 2
+	default_quest_shape: ""
+	quest_links: []
+	quests: [
+		{
+			id: "6D5D643B89FF17D8"
+			x: 0.0d
+			y: 0.0d
+			dependencies: ["23791869C753428B"]
+			tasks: [{ id: "724C1C2BEA452927" type: "item" item: { count: 1 id: "irons_spellbooks:iron_spell_book" } }]
+			rewards: [{ id: "37F8204DA8B0EC2F" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "17AEE328E8359D33"
+			x: 2.0d
+			y: -1.0d
+			dependencies: ["6D5D643B89FF17D8"]
+			tasks: [{ id: "2D9FC30DA5DEB8F1" type: "item" item: { count: 1 id: "irons_spellbooks:arcane_essence" } }]
+			rewards: [{ id: "12FBCB92A0C4D3F3" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "7F9609DF3CE4F878"
+			x: 2.0d
+			y: 1.0d
+			dependencies: ["6D5D643B89FF17D8"]
+			tasks: [{ id: "52DA53A47DDBE84C" type: "item" item: { count: 1 id: "irons_spellbooks:inscription_table" } }]
+			rewards: [{ id: "31B017182DC01037" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "148E76471267D68A"
+			x: 4.0d
+			y: -1.0d
+			dependencies: ["17AEE328E8359D33"]
+			tasks: [{ id: "48CBA0C8E47893FB" type: "item" item: { count: 1 id: "irons_spellbooks:scroll_forge" } }]
+			rewards: [{ id: "7EA16144EA6D508B" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "096149CFFB387AC0"
+			x: 4.0d
+			y: 1.0d
+			dependencies: ["7F9609DF3CE4F878"]
+			tasks: [{ id: "785BFF9FFDA1D6C3" type: "item" item: { count: 1 id: "irons_spellbooks:arcane_anvil" } }]
+			rewards: [{ id: "6CDFAB488A4BBBB7" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "108CE478EC128B62"
+			x: 6.0d
+			y: -1.0d
+			dependencies: ["148E76471267D68A"]
+			tasks: [{ id: "267A1D732042412E" type: "item" item: { count: 1 id: "irons_spellbooks:alchemist_cauldron" } }]
+			rewards: [{ id: "3F4D6344A02BCB3C" type: "xp_levels" xp_levels: 2 }]
+		}
+		{
+			id: "0051297881B2C121"
+			x: 6.0d
+			y: 1.0d
+			dependencies: ["096149CFFB387AC0"]
+			tasks: [{ id: "7927539030D98F4F" type: "kill" entity: "irons_spellbooks:dead_king" value: 1L }]
+			rewards: [{ id: "076DC0C27D7B5ED2" type: "xp_levels" xp_levels: 10 }]
+		}
+	]
+}

@@ -1,21 +1,30 @@
 {
-	chapter.50FEEFA46FFF7746.title: "The Path"
+	chapter.1CE4EAE5C8575E5D.title: "Getting Started"
 	quest.23791869C753428B.title: "Welcome"
 	quest.23791869C753428B.quest_desc: ["Fight, learn magic, build factories. Tick this to begin."]
+	quest.42FD0C37137E34B1.title: "Pack Your Bags"
+	quest.42FD0C37137E34B1.quest_desc: ["A backpack for the road."]
+	quest.00249A7794AAFE09.title: "Rest Here"
+	quest.00249A7794AAFE09.quest_desc: ["Standing near a campfire heals you."]
+	quest.2DA82ABB442FEA4B.title: "Suit Up"
+	quest.2DA82ABB442FEA4B.quest_desc: ["Iron before you go looking for trouble."]
+	quest.22D780435DFA7E12.title: "Workbench To Go"
+	quest.22D780435DFA7E12.quest_desc: ["Craft anywhere."]
+	quest.202271160A17AA8B.title: "Find Your Way"
+	quest.202271160A17AA8B.quest_desc: ["Search for any biome."]
+	quest.2BC1B65B59E278EC.title: "Find Trouble"
+	quest.2BC1B65B59E278EC.quest_desc: ["Search for structures and dungeons."]
+	quest.642CAFC271AFF41B.title: "Site of Grace"
+	quest.642CAFC271AFF41B.quest_desc: ["Place waystones to travel back."]
+	chapter.50FEEFA46FFF7746.title: "The Path"
 	quest.3AF856B7E9B3C9CC.title: "A Real Weapon"
 	quest.3AF856B7E9B3C9CC.quest_desc: ["Craft an iron tachi."]
-	quest.6D5D643B89FF17D8.title: "First Spellbook"
-	quest.6D5D643B89FF17D8.quest_desc: ["Magic starts here."]
 	quest.567BED689E359D40.title: "Ferrous Wroughtnaut"
 	quest.567BED689E359D40.quest_desc: ["Strike when its axe is stuck."]
-	quest.7F9609DF3CE4F878.title: "Inscription Table"
-	quest.7F9609DF3CE4F878.quest_desc: ["Put spells into your book."]
 	quest.6CCB44FE32888962.title: "Frostmaw"
 	quest.6CCB44FE32888962.quest_desc: ["A sleeping giant of the snow."]
 	quest.17B4E4DFEDECFCB0.title: "Umvuthi"
 	quest.17B4E4DFEDECFCB0.quest_desc: ["The sun chief of the savanna."]
-	quest.0051297881B2C121.title: "The Dead King"
-	quest.0051297881B2C121.quest_desc: ["Bring your best spells."]
 	quest.5DA4ACCC8EDBEA41.title: "Netherite Monstrosity"
 	quest.5DA4ACCC8EDBEA41.quest_desc: ["Deep in the Nether."]
 	quest.4A68075717C53591.title: "Ignis"
@@ -23,7 +32,30 @@
 	quest.6A94B0D67B1B75B7.title: "Ender Guardian"
 	quest.6A94B0D67B1B75B7.quest_desc: ["Waiting beyond the End."]
 	quest.21CBA637AB312EFB.title: "The Harbinger"
-	quest.21CBA637AB312EFB.quest_desc: ["The final test, for now."]
+	quest.21CBA637AB312EFB.quest_desc: ["The gate to the late game."]
+	quest.2C06111FBD3A1EF6.title: "Ancient Remnant"
+	quest.2C06111FBD3A1EF6.quest_desc: ["Something old under the sand."]
+	quest.7FBE78B2CCFCC437.title: "The Leviathan"
+	quest.7FBE78B2CCFCC437.quest_desc: ["It waits in the deep."]
+	quest.7B046D8D4AA699FD.title: "Maledictus"
+	quest.7B046D8D4AA699FD.quest_desc: ["A cursed champion of the frozen dead."]
+	quest.56C6B30D89E59784.title: "Scylla"
+	quest.56C6B30D89E59784.quest_desc: ["Mistress of the storm."]
+	chapter.1E3F405735D3140E.title: "Magic"
+	quest.6D5D643B89FF17D8.title: "First Spellbook"
+	quest.6D5D643B89FF17D8.quest_desc: ["Magic starts here."]
+	quest.17AEE328E8359D33.title: "Arcane Essence"
+	quest.17AEE328E8359D33.quest_desc: ["The fuel of spellcraft."]
+	quest.7F9609DF3CE4F878.title: "Inscription Table"
+	quest.7F9609DF3CE4F878.quest_desc: ["Put spells into your book."]
+	quest.148E76471267D68A.title: "Scroll Forge"
+	quest.148E76471267D68A.quest_desc: ["Write your own scrolls."]
+	quest.096149CFFB387AC0.title: "Arcane Anvil"
+	quest.096149CFFB387AC0.quest_desc: ["Make spells and gear stronger."]
+	quest.108CE478EC128B62.title: "Alchemist Cauldron"
+	quest.108CE478EC128B62.quest_desc: ["Brew inks and elixirs."]
+	quest.0051297881B2C121.title: "The Dead King"
+	quest.0051297881B2C121.quest_desc: ["Bring your best spells."]
 	chapter.1A07A3584E9A9D3C.title: "The Workshop"
 	quest.210625ECF98DC30F.title: "Andesite Alloy"
 	quest.210625ECF98DC30F.quest_desc: ["The base of everything Create."]
@@ -39,6 +71,10 @@
 	quest.54548278824F61F1.quest_desc: ["Your first assembly line."]
 	quest.2311FE438B5E96DA.title: "Automation"
 	quest.2311FE438B5E96DA.quest_desc: ["Let the factory move its own items."]
+	quest.23825C07601E4DD7.title: "Physics Assembler"
+	quest.23825C07601E4DD7.quest_desc: ["Turn a build into a moving thing."]
+	quest.5F2E970FD74F1633.title: "Take Flight"
+	quest.5F2E970FD74F1633.quest_desc: ["Propellers for your first airship."]
 	chapter.70F96FD104FE5579.title: "Beyond the Workshop"
 	quest.5D13874D8F9DFA92.title: "Certus Quartz"
 	quest.5D13874D8F9DFA92.quest_desc: ["Start of digital storage."]
@@ -52,4 +88,10 @@
 	quest.0BBE7B568D7743EB.quest_desc: ["The frame of bigger machines."]
 	quest.358DBF15A656AE20.title: "Digital Miner"
 	quest.358DBF15A656AE20.quest_desc: ["Mining without a pickaxe."]
+	quest.2393C3149BD16CF5.title: "Grow Your Resources"
+	quest.2393C3149BD16CF5.quest_desc: ["Mystical Agriculture starts here."]
+	quest.50FD74D2A877607A.title: "Infusion Altar"
+	quest.50FD74D2A877607A.quest_desc: ["Craft better seeds."]
+	quest.7F9267592611925A.title: "Supremium"
+	quest.7F9267592611925A.quest_desc: ["The top essence tier."]
 }
