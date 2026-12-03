@@ -1,0 +1,25 @@
+{
+	id: "40B60D1AF9B5C9A5"
+	filename: "skies"
+	group: "4D87D8849CDB5240"
+	order_index: 7
+	icon: { id: "aeronautics:propeller_bearing" }
+	default_quest_shape: ""
+	quest_links: []
+	quests: [
+		{ id: "6B204A3DD43ABA6C" x: 0.0d y: 1.5d dependencies: ["210625ECF98DC30F"] tasks: [{ id: "1C60D05E0F4FD7EA" type: "item" item: { count: 1 id: "create:track" } }] rewards: [{ id: "6F983177CB4153A1" type: "xp_levels" xp_levels: 2 } { id: "1848021AF881229A" type: "item" item: { count: 1 id: "create:super_glue" } count: 1 }] }
+		{ id: "4559612D7765DF2D" x: 0.0d y: 4.5d dependencies: ["542F4F6916343D21"] tasks: [{ id: "222B10A517FCEAD1" type: "item" item: { count: 1 id: "create:railway_casing" } }] rewards: [{ id: "58C598DAFC060F3E" type: "xp_levels" xp_levels: 2 } { id: "3BFADFBAADBEA161" type: "item" item: { count: 1 id: "create:andesite_alloy" } count: 16 }] }
+		{ id: "197AC48731EBE7CB" x: 2.0d y: 1.5d dependencies: ["6B204A3DD43ABA6C" "4559612D7765DF2D"] tasks: [{ id: "600689D74CAEBD04" type: "item" item: { count: 1 id: "create:track_station" } }] rewards: [{ id: "0F568FF67519449C" type: "xp_levels" xp_levels: 2 } { id: "1E1CAF5D52989FDD" type: "item" item: { count: 1 id: "minecraft:phantom_membrane" } count: 2 }] }
+		{ id: "03B46CC9B0523451" x: 4.0d y: 0.0d dependencies: ["197AC48731EBE7CB"] tasks: [{ id: "176E8A08722DC015" type: "item" item: { count: 1 id: "create:track_signal" } }] rewards: [{ id: "0C3FAFEE76172E4E" type: "xp_levels" xp_levels: 2 } { id: "6BEBEEE3D95AC138" type: "item" item: { count: 1 id: "create:super_glue" } count: 1 }] }
+		{ id: "6439A9EB7D02986F" x: 4.0d y: 1.5d dependencies: ["197AC48731EBE7CB"] tasks: [{ id: "0E12598934C96E30" type: "item" item: { count: 1 id: "railways:conductor_whistle" } }] rewards: [{ id: "76701EADBC04400D" type: "xp_levels" xp_levels: 2 } { id: "42944EACAAE530AF" type: "item" item: { count: 1 id: "create:andesite_alloy" } count: 16 }] }
+		{ id: "0F765A5F401CB6DA" x: 4.0d y: 3.0d dependencies: ["197AC48731EBE7CB"] tasks: [{ id: "4B919CB54EF33636" type: "item" item: { count: 1 id: "createrailwaysnavigator:advanced_display" } }] rewards: [{ id: "7928E466C290CB66" type: "xp_levels" xp_levels: 2 } { id: "37A7CF9F0CFDDAEB" type: "item" item: { count: 1 id: "minecraft:phantom_membrane" } count: 2 }] }
+		{ id: "23825C07601E4DD7" x: 0.0d y: 8.25d dependencies: ["54548278824F61F1"] tasks: [{ id: "4F7200C77A3FD6A0" type: "item" item: { count: 1 id: "simulated:physics_assembler" } }] rewards: [{ id: "0EA8D0B31FD10860" type: "xp_levels" xp_levels: 2 } { id: "1DD90BE7D43CB7B2" type: "item" item: { count: 1 id: "create:super_glue" } count: 1 }] }
+		{ id: "5F2E970FD74F1633" x: 2.0d y: 6.0d dependencies: ["23825C07601E4DD7"] tasks: [{ id: "56F8A3E7ECC6287B" type: "item" item: { count: 1 id: "aeronautics:propeller_bearing" } }] rewards: [{ id: "1CA5B68C097C776C" type: "xp_levels" xp_levels: 2 } { id: "38BEAF24579F1B52" type: "item" item: { count: 1 id: "create:andesite_alloy" } count: 16 }] }
+		{ id: "28505A85304EF63B" x: 2.0d y: 7.5d dependencies: ["23825C07601E4DD7"] tasks: [{ id: "4F1C4FDAD3747ED3" type: "item" item: { count: 1 id: "aeronautics:white_envelope" } count: 16L }] rewards: [{ id: "2D9547BE0AB6E1A2" type: "xp_levels" xp_levels: 2 } { id: "7DAED843DEE3F4D0" type: "item" item: { count: 1 id: "minecraft:phantom_membrane" } count: 2 }] }
+		{ id: "4F968A5B0BE80FDB" x: 4.0d y: 7.5d dependencies: ["28505A85304EF63B"] tasks: [{ id: "51659FBEA146B15A" type: "item" item: { count: 1 id: "aeronautics:adjustable_burner" } }] rewards: [{ id: "06F53C2B9D584E27" type: "xp_levels" xp_levels: 2 } { id: "56176BBD9CEFD335" type: "item" item: { count: 1 id: "create:super_glue" } count: 1 }] }
+		{ id: "380B72315DBE1549" x: 4.0d y: 6.0d dependencies: ["5F2E970FD74F1633"] tasks: [{ id: "62DD4694677E3383" type: "item" item: { count: 1 id: "simulated:steering_wheel" } }] rewards: [{ id: "01D4D38F39ACC94F" type: "xp_levels" xp_levels: 2 } { id: "3AA3AF32C8FEAE4F" type: "item" item: { count: 1 id: "create:andesite_alloy" } count: 16 }] }
+		{ id: "039E117B6EB8912B" x: 6.0d y: 6.0d dependencies: ["380B72315DBE1549"] tasks: [{ id: "4DFFC5A456D7F680" type: "item" item: { count: 1 id: "simulated:altitude_sensor" } }] rewards: [{ id: "7DE9FC2730D2E128" type: "xp_levels" xp_levels: 2 } { id: "613FD42D7550D63D" type: "item" item: { count: 1 id: "minecraft:phantom_membrane" } count: 2 }] }
+		{ id: "3C10DB2F6770B7BA" x: 2.0d y: 9.0d dependencies: ["23825C07601E4DD7"] tasks: [{ id: "7636D6897952CC7C" type: "item" item: { count: 1 id: "simulated:rope_winch" } }] rewards: [{ id: "1E8684DDA9AE0AFD" type: "xp_levels" xp_levels: 2 } { id: "6B4E910D931701C8" type: "item" item: { count: 1 id: "create:super_glue" } count: 1 }] }
+		{ id: "471E9C1519199DFD" x: 2.0d y: 10.5d dependencies: ["23825C07601E4DD7"] tasks: [{ id: "4EDB8C53A6D446E4" type: "item" item: { count: 1 id: "offroad:wheel_mount" } }] rewards: [{ id: "432AA4F1148F78FC" type: "xp_levels" xp_levels: 2 } { id: "61AA6498F377EBB7" type: "item" item: { count: 1 id: "create:andesite_alloy" } count: 16 }] }
+	]
+}

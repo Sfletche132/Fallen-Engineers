@@ -1,46 +1,114 @@
 {
+	chapter_group.5F2D17A2FD78B1F6.title: "Adventure"
 	chapter.1CE4EAE5C8575E5D.title: "Getting Started"
 	quest.23791869C753428B.title: "Welcome"
 	quest.23791869C753428B.quest_desc: ["Fight, learn magic, build factories. Tick this to begin."]
 	quest.42FD0C37137E34B1.title: "Pack Your Bags"
 	quest.42FD0C37137E34B1.quest_desc: ["A backpack for the road."]
-	quest.00249A7794AAFE09.title: "Rest Here"
-	quest.00249A7794AAFE09.quest_desc: ["Standing near a campfire heals you."]
-	quest.2DA82ABB442FEA4B.title: "Suit Up"
-	quest.2DA82ABB442FEA4B.quest_desc: ["Iron before you go looking for trouble."]
+	quest.49D6BF27280DBDD2.title: "Bigger Bag"
+	quest.49D6BF27280DBDD2.quest_desc: ["Upgrade the backpack to iron tier."]
+	quest.1227A9929E8BF941.title: "Crafting Upgrade"
+	quest.1227A9929E8BF941.quest_desc: ["A workbench inside your bag."]
 	quest.22D780435DFA7E12.title: "Workbench To Go"
 	quest.22D780435DFA7E12.quest_desc: ["Craft anywhere."]
+	quest.00249A7794AAFE09.title: "Rest Here"
+	quest.00249A7794AAFE09.quest_desc: ["Standing near a campfire heals you."]
+	quest.0A9F78C865F99A89.title: "Sleeping Bag"
+	quest.0A9F78C865F99A89.quest_desc: ["Sleep without moving your spawn."]
+	quest.2DA82ABB442FEA4B.title: "Suit Up"
+	quest.2DA82ABB442FEA4B.quest_desc: ["Iron before you go looking for trouble."]
+	quest.67EF4376E0F80CC5.title: "Keep Them Away"
+	quest.67EF4376E0F80CC5.quest_desc: ["A magnum torch stops monsters spawning around your base."]
+	quest.2AB304D2BFFA6AB2.title: "Better Storage"
+	quest.2AB304D2BFFA6AB2.quest_desc: ["Iron chests hold more."]
 	quest.202271160A17AA8B.title: "Find Your Way"
 	quest.202271160A17AA8B.quest_desc: ["Search for any biome."]
 	quest.2BC1B65B59E278EC.title: "Find Trouble"
 	quest.2BC1B65B59E278EC.quest_desc: ["Search for structures and dungeons."]
 	quest.642CAFC271AFF41B.title: "Site of Grace"
 	quest.642CAFC271AFF41B.quest_desc: ["Place waystones to travel back."]
+	quest.75B80B7C2F3FFF51.title: "Warp Stone"
+	quest.75B80B7C2F3FFF51.quest_desc: ["Travel to a known waystone from anywhere."]
 	chapter.50FEEFA46FFF7746.title: "The Path"
 	quest.3AF856B7E9B3C9CC.title: "A Real Weapon"
 	quest.3AF856B7E9B3C9CC.quest_desc: ["Craft an iron tachi."]
+	quest.0295AA46FFC25A02.title: "Foliaath"
+	quest.0295AA46FFC25A02.quest_desc: ["A hungry plant in the jungle."]
 	quest.567BED689E359D40.title: "Ferrous Wroughtnaut"
 	quest.567BED689E359D40.quest_desc: ["Strike when its axe is stuck."]
+	quest.25C0CE46099CA988.title: "Its Own Axe"
+	quest.25C0CE46099CA988.quest_desc: ["Claim the Wroughtnaut's weapon."]
 	quest.6CCB44FE32888962.title: "Frostmaw"
 	quest.6CCB44FE32888962.quest_desc: ["A sleeping giant of the snow."]
 	quest.17B4E4DFEDECFCB0.title: "Umvuthi"
 	quest.17B4E4DFEDECFCB0.quest_desc: ["The sun chief of the savanna."]
+	quest.5C06A7775570A1B1.title: "Ender Golem"
+	quest.5C06A7775570A1B1.quest_desc: ["Found in the Ruined Citadel, in the End."]
+	quest.7C8F12A078A7A881.title: "Ignited Revenant"
+	quest.7C8F12A078A7A881.quest_desc: ["A shielded guard of the Nether."]
 	quest.5DA4ACCC8EDBEA41.title: "Netherite Monstrosity"
-	quest.5DA4ACCC8EDBEA41.quest_desc: ["Deep in the Nether."]
+	quest.5DA4ACCC8EDBEA41.quest_desc: ["Deep in the Nether. Drops the cells needed for an ME Controller."]
+	quest.187AEF3F2476B25B.title: "Infernal Forge"
+	quest.187AEF3F2476B25B.quest_desc: ["The Monstrosity's hammer."]
+	quest.2024CFE5DB0F3CBD.title: "Power Cells"
+	quest.2024CFE5DB0F3CBD.quest_desc: ["Keep some for your network."]
 	quest.4A68075717C53591.title: "Ignis"
-	quest.4A68075717C53591.quest_desc: ["Keeper of the burning arena."]
+	quest.4A68075717C53591.quest_desc: ["Keeper of the burning arena. Drops ignitium, needed for the Awakening Altar."]
+	quest.392453AA22E6573C.title: "Ignitium Armour"
+	quest.392453AA22E6573C.quest_desc: ["Wear the fire."]
 	quest.6A94B0D67B1B75B7.title: "Ender Guardian"
 	quest.6A94B0D67B1B75B7.quest_desc: ["Waiting beyond the End."]
 	quest.21CBA637AB312EFB.title: "The Harbinger"
-	quest.21CBA637AB312EFB.quest_desc: ["The gate to the late game."]
+	quest.21CBA637AB312EFB.quest_desc: ["Its witherite is needed for the Digital Miner."]
 	quest.2C06111FBD3A1EF6.title: "Ancient Remnant"
 	quest.2C06111FBD3A1EF6.quest_desc: ["Something old under the sand."]
 	quest.7FBE78B2CCFCC437.title: "The Leviathan"
 	quest.7FBE78B2CCFCC437.quest_desc: ["It waits in the deep."]
 	quest.7B046D8D4AA699FD.title: "Maledictus"
 	quest.7B046D8D4AA699FD.quest_desc: ["A cursed champion of the frozen dead."]
+	quest.45D96F5AA33E40FB.title: "Cursium Armour"
+	quest.45D96F5AA33E40FB.quest_desc: ["Armour of the frozen prison."]
 	quest.56C6B30D89E59784.title: "Scylla"
 	quest.56C6B30D89E59784.quest_desc: ["Mistress of the storm."]
+	quest.49C20A0791151EE6.title: "Champion"
+	quest.49C20A0791151EE6.quest_desc: ["Defeat every Cataclysm boss."]
+	chapter.062D7972F5CD5F83.title: "Arsenal"
+	quest.201E9ED82BB96B3D.title: "Katana"
+	quest.201E9ED82BB96B3D.quest_desc: ["Fast cuts."]
+	quest.479C2425C8454C7B.title: "Claymore"
+	quest.479C2425C8454C7B.quest_desc: ["Slow, heavy, satisfying."]
+	quest.0A747948E04A852C.title: "Twinblade"
+	quest.0A747948E04A852C.quest_desc: ["Both ends are sharp."]
+	quest.0C24C0E95E45CD6C.title: "Runic Weapon"
+	quest.0C24C0E95E45CD6C.quest_desc: ["Found as treasure; it carries a power."]
+	quest.2760980078CF3977.title: "Uchigatana"
+	quest.2760980078CF3977.quest_desc: ["Draw, strike, sheathe."]
+	quest.344C9B420EA4A580.title: "Greatsword"
+	quest.344C9B420EA4A580.quest_desc: ["Big swings."]
+	quest.6C891A78A203B576.title: "Skill Book"
+	quest.6C891A78A203B576.quest_desc: ["Learn a new combat skill."]
+	quest.6CF3932989F9E6DD.title: "Fists"
+	quest.6CF3932989F9E6DD.quest_desc: ["Fight with gloves."]
+	quest.26177C891D3205B8.title: "Padded Armour"
+	quest.26177C891D3205B8.quest_desc: ["The base layer of knightly armour."]
+	quest.20448B7E18755069.title: "Mail"
+	quest.20448B7E18755069.quest_desc: ["Rings of steel."]
+	quest.38F660A87A1885D0.title: "Knight"
+	quest.38F660A87A1885D0.quest_desc: ["Full plate."]
+	quest.643807A83DC83D2A.title: "Kite Shield"
+	quest.643807A83DC83D2A.quest_desc: ["Hold the line."]
+	quest.1B2DBB90A8549B51.title: "Warrior Set"
+	quest.1B2DBB90A8549B51.quest_desc: ["A different style of armour."]
+	quest.7F7CE93F8CC02B8E.title: "Steampunk Set"
+	quest.7F7CE93F8CC02B8E.quest_desc: ["Armour for engineers."]
+	quest.622A5B10C8538EF3.title: "Double Jump"
+	quest.622A5B10C8538EF3.quest_desc: ["Artifacts hide in chests and mimics."]
+	quest.10B8559252E79754.title: "Crystal Heart"
+	quest.10B8559252E79754.quest_desc: ["More health."]
+	quest.3E1384AE9CA999F8.title: "Running Shoes"
+	quest.3E1384AE9CA999F8.quest_desc: ["Gotta go fast."]
+	quest.7F3B4CB70262D52A.title: "Power Glove"
+	quest.7F3B4CB70262D52A.quest_desc: ["Hit harder."]
 	chapter.1E3F405735D3140E.title: "Magic"
 	quest.6D5D643B89FF17D8.title: "First Spellbook"
 	quest.6D5D643B89FF17D8.quest_desc: ["Magic starts here."]
@@ -54,44 +122,319 @@
 	quest.096149CFFB387AC0.quest_desc: ["Make spells and gear stronger."]
 	quest.108CE478EC128B62.title: "Alchemist Cauldron"
 	quest.108CE478EC128B62.quest_desc: ["Brew inks and elixirs."]
+	quest.4577819C430DF8C3.title: "Mithril"
+	quest.4577819C430DF8C3.quest_desc: ["A rare magical metal, mined deep."]
+	quest.013F74F2194E90F3.title: "Gold Spellbook"
+	quest.013F74F2194E90F3.quest_desc: ["More spell slots."]
+	quest.716DAF99CD21609F.title: "Diamond Spellbook"
+	quest.716DAF99CD21609F.quest_desc: ["More still."]
+	quest.4E2692C33C099CA9.title: "Netherite Spellbook"
+	quest.4E2692C33C099CA9.quest_desc: ["The finest binding."]
+	quest.58D891EF307CE72A.title: "Rare Ink"
+	quest.58D891EF307CE72A.quest_desc: ["Better scrolls."]
+	quest.4CD50573E3BC722D.title: "Legendary Ink"
+	quest.4CD50573E3BC722D.quest_desc: ["The best scrolls."]
+	quest.6C59E3D4BD9BC2DD.title: "School of Fire"
+	quest.6C59E3D4BD9BC2DD.quest_desc: ["Specialise in flame."]
+	quest.41D913D5CB15118E.title: "School of Ice"
+	quest.41D913D5CB15118E.quest_desc: ["Specialise in frost."]
+	quest.7B6118C2B041F2A8.title: "School of Storms"
+	quest.7B6118C2B041F2A8.quest_desc: ["Specialise in lightning."]
+	quest.0842732087B7167B.title: "School of Light"
+	quest.0842732087B7167B.quest_desc: ["Specialise in holy magic."]
+	quest.418C1E7608C121A1.title: "School of Blood"
+	quest.418C1E7608C121A1.quest_desc: ["Specialise in blood magic."]
+	quest.5AA9C5C65895A20B.title: "School of Nature"
+	quest.5AA9C5C65895A20B.quest_desc: ["Specialise in nature magic."]
+	quest.30D42EE2B72362E0.title: "Into the Catacombs"
+	quest.30D42EE2B72362E0.quest_desc: ["The Dead King's halls."]
 	quest.0051297881B2C121.title: "The Dead King"
 	quest.0051297881B2C121.quest_desc: ["Bring your best spells."]
-	chapter.1A07A3584E9A9D3C.title: "The Workshop"
+	quest.7C7824B405270FD2.title: "Necronomicon"
+	quest.7C7824B405270FD2.quest_desc: ["The king's own book."]
+	quest.08A9F6405005D6B8.title: "Pyromancer Tower"
+	quest.08A9F6405005D6B8.quest_desc: ["Someone up there likes fire."]
+	quest.0908CA387A05D1ED.title: "Abyssal Magic"
+	quest.0908CA387A05D1ED.quest_desc: ["Spells born of Cataclysm."]
+	quest.1D2FE9D8030D3C95.title: "Cursium Mage"
+	quest.1D2FE9D8030D3C95.quest_desc: ["Armour for a battle mage."]
+	chapter.409E2F2CFC4C4323.title: "Exploration"
+	quest.0076DB948A329333.title: "Into the Nether"
+	quest.0076DB948A329333.quest_desc: ["Remade by Incendium."]
+	quest.34A520EA3654C08E.title: "Into the End"
+	quest.34A520EA3654C08E.quest_desc: ["Remade by Nullscape."]
+	quest.5D21DC8AEA60A751.title: "Bastion"
+	quest.5D21DC8AEA60A751.quest_desc: ["Mind the piglins."]
+	quest.23C108FA31996C8A.title: "Skylands"
+	quest.23C108FA31996C8A.quest_desc: ["Islands in the air."]
+	quest.5A81F8EDBD6F3140.title: "Yellowstone"
+	quest.5A81F8EDBD6F3140.quest_desc: ["Hot springs and colour."]
+	quest.7AB868747CAC28DD.title: "Volcanic Peaks"
+	quest.7AB868747CAC28DD.quest_desc: ["Climb a volcano."]
+	quest.36B76B122FAA44FF.title: "Redwoods"
+	quest.36B76B122FAA44FF.quest_desc: ["Very tall trees."]
+	quest.5F84105934DC7CBD.title: "Lavender Fields"
+	quest.5F84105934DC7CBD.quest_desc: ["A quiet purple place."]
+	quest.059C0AD8EBFC1F0F.title: "Ruined Citadel"
+	quest.059C0AD8EBFC1F0F.quest_desc: ["Home of the Ender Golem."]
+	quest.3D33282A143F5A0C.title: "Burning Arena"
+	quest.3D33282A143F5A0C.quest_desc: ["Where Ignis waits."]
+	quest.23214623CEC0B17D.title: "Sunken City"
+	quest.23214623CEC0B17D.quest_desc: ["Under the waves."]
+	quest.197F384816B0B67A.title: "Keep Kayra"
+	quest.197F384816B0B67A.quest_desc: ["A great fortress."]
+	quest.2608147F572AC771.title: "Heavenly Challenger"
+	quest.2608147F572AC771.quest_desc: ["An airship dungeon."]
+	quest.5AC17579C652A02A.title: "Lone Citadel"
+	quest.5AC17579C652A02A.quest_desc: ["A castle by itself."]
+	quest.28BE6674E28BBB02.title: "Set Sail"
+	quest.28BE6674E28BBB02.quest_desc: ["Find a frigate at sea."]
+	quest.7CC5B316A0754B75.title: "Bounty Board"
+	quest.7CC5B316A0754B75.quest_desc: ["Take jobs for rewards. Villages have them."]
+	chapter_group.4D87D8849CDB5240.title: "Engineering"
+	chapter.1A07A3584E9A9D3C.title: "Create: Foundations"
 	quest.210625ECF98DC30F.title: "Andesite Alloy"
 	quest.210625ECF98DC30F.quest_desc: ["The base of everything Create."]
+	quest.7CA60C2C1C82F6AA.title: "Wrench"
+	quest.7CA60C2C1C82F6AA.quest_desc: ["Rotate and pick up machines."]
+	quest.5BF87B190E7CB4F7.title: "Goggles"
+	quest.5BF87B190E7CB4F7.quest_desc: ["See stress and speed."]
 	quest.0E5D215BB2D336EA.title: "Rotation"
 	quest.0E5D215BB2D336EA.quest_desc: ["Free power from water."]
+	quest.2CEDDDD533CBEDE6.title: "Large Water Wheel"
+	quest.2CEDDDD533CBEDE6.quest_desc: ["More stress capacity."]
+	quest.447F4F34FAD1AFCC.title: "Windmill"
+	quest.447F4F34FAD1AFCC.quest_desc: ["Power from sails."]
 	quest.46A24390F82ABD8C.title: "Press"
 	quest.46A24390F82ABD8C.quest_desc: ["Flatten things into sheets."]
+	quest.5101210367294D7B.title: "Millstone"
+	quest.5101210367294D7B.quest_desc: ["Grind ores and crops."]
+	quest.35DB3DB9B82613B7.title: "Fan"
+	quest.35DB3DB9B82613B7.quest_desc: ["Wash, smoke and blast."]
+	quest.3369E08A5D8CAFCC.title: "Crushing Wheels"
+	quest.3369E08A5D8CAFCC.quest_desc: ["Much better ore yields."]
+	quest.5CE73B7ADDB6F42B.title: "Saw"
+	quest.5CE73B7ADDB6F42B.quest_desc: ["Cut wood automatically."]
 	quest.197DF13E70DA0C06.title: "Mixer"
 	quest.197DF13E70DA0C06.quest_desc: ["Alloys and more."]
+	quest.24D24FE7865354E5.title: "Drill"
+	quest.24D24FE7865354E5.quest_desc: ["Mine with rotation."]
+	quest.5B177F2400CD6242.title: "Pumps"
+	quest.5B177F2400CD6242.quest_desc: ["Move fluids."]
+	quest.63F29759BE4A4A71.title: "Spout"
+	quest.63F29759BE4A4A71.quest_desc: ["Fill things."]
+	quest.1889CF43A33440C0.title: "Blaze Burner"
+	quest.1889CF43A33440C0.quest_desc: ["Heat for mixing and boilers."]
+	quest.6356AC3BF0D25DC2.title: "Steam Power"
+	quest.6356AC3BF0D25DC2.quest_desc: ["Serious stress capacity."]
 	quest.542F4F6916343D21.title: "Brass"
 	quest.542F4F6916343D21.quest_desc: ["The next tier."]
+	quest.4E4CC5F53862A9AC.title: "Electron Tube"
+	quest.4E4CC5F53862A9AC.quest_desc: ["Brass-age electronics."]
+	quest.184F33C51139525D.title: "Deployer"
+	quest.184F33C51139525D.quest_desc: ["A robot hand."]
 	quest.54548278824F61F1.title: "Precision Mechanism"
 	quest.54548278824F61F1.quest_desc: ["Your first assembly line."]
 	quest.2311FE438B5E96DA.title: "Automation"
 	quest.2311FE438B5E96DA.quest_desc: ["Let the factory move its own items."]
+	quest.090565122ACBF65E.title: "Mechanical Crafting"
+	quest.090565122ACBF65E.quest_desc: ["Large recipes."]
+	quest.5ED8C86957E03184.title: "Packages"
+	quest.5ED8C86957E03184.quest_desc: ["Ship items around your base."]
+	chapter.36CE871DBD914E23.title: "Create: Industry"
+	quest.24288ECF770CB671.title: "Electric Motor"
+	quest.24288ECF770CB671.quest_desc: ["Rotation from electricity."]
+	quest.0D345E57482564A8.title: "Alternator"
+	quest.0D345E57482564A8.quest_desc: ["Electricity from rotation."]
+	quest.0236D667DC89660F.title: "Accumulator"
+	quest.0236D667DC89660F.quest_desc: ["Store power."]
+	quest.08B48C96DB11C083.title: "Rolling Mill"
+	quest.08B48C96DB11C083.quest_desc: ["Rods and wire."]
+	quest.1A8ED8A3D65AAE4E.title: "Tesla Coil"
+	quest.1A8ED8A3D65AAE4E.quest_desc: ["Zap."]
+	quest.2FC013FC234EBE94.title: "Oil Scanner"
+	quest.2FC013FC234EBE94.quest_desc: ["Find crude oil."]
+	quest.6D5FEA70511E289C.title: "Distillation"
+	quest.6D5FEA70511E289C.quest_desc: ["Refine oil into fuel."]
+	quest.3A5D57148CA2EA91.title: "Diesel Engine"
+	quest.3A5D57148CA2EA91.quest_desc: ["Compact power."]
+	quest.0A07D4E4D202F9CC.title: "Huge Engine"
+	quest.0A07D4E4D202F9CC.quest_desc: ["Very compact it is not."]
+	quest.76E2CEA3156F4B0C.title: "Coke Oven"
+	quest.76E2CEA3156F4B0C.quest_desc: ["The start of heavy industry."]
+	quest.303E34A515F6635D.title: "Steel"
+	quest.303E34A515F6635D.quest_desc: ["From the industrial blast furnace."]
+	quest.139A58ACDD0583B7.title: "Aluminium"
+	quest.139A58ACDD0583B7.quest_desc: ["Light metal."]
+	quest.7BDDB23E49A1AD00.title: "Generator Coil"
+	quest.7BDDB23E49A1AD00.quest_desc: ["New Age electricity."]
+	quest.57C471753AF6167A.title: "Energiser"
+	quest.57C471753AF6167A.quest_desc: ["Charge magnets."]
+	quest.24E76213A198AD5A.title: "Reactor"
+	quest.24E76213A198AD5A.quest_desc: ["Nuclear power, the Create way."]
+	quest.4FE041A93D850FEA.title: "Cannon Mount"
+	quest.4FE041A93D850FEA.quest_desc: ["Start your artillery."]
+	quest.3D48E7EAE3CA8F2E.title: "Ammunition"
+	quest.3D48E7EAE3CA8F2E.quest_desc: ["Something to fire."]
+	quest.47840F6C9EC0F46B.title: "High Explosive"
+	quest.47840F6C9EC0F46B.quest_desc: ["Something that explodes."]
+	quest.66154229A683218B.title: "Blaze Enchanter"
+	quest.66154229A683218B.quest_desc: ["Automated enchanting."]
+	quest.2890C3285E01FDE4.title: "Experience Hatch"
+	quest.2890C3285E01FDE4.quest_desc: ["Move experience around."]
+	quest.12F0918985446367.title: "Jetpack"
+	quest.12F0918985446367.quest_desc: ["Fly on compressed air."]
+	quest.6244BC29B527317A.title: "Chunk Loader"
+	quest.6244BC29B527317A.quest_desc: ["Keep machines running."]
+	quest.273B85C86DA90E80.title: "Brake"
+	quest.273B85C86DA90E80.quest_desc: ["More control over your drivetrain."]
+	quest.5D43B215612D1CD8.title: "Kinetic Battery"
+	quest.5D43B215612D1CD8.quest_desc: ["Store rotation."]
+	chapter.40B60D1AF9B5C9A5.title: "Rails and Skies"
+	quest.6B204A3DD43ABA6C.title: "Tracks"
+	quest.6B204A3DD43ABA6C.quest_desc: ["Lay some rail."]
+	quest.4559612D7765DF2D.title: "Railway Casing"
+	quest.4559612D7765DF2D.quest_desc: ["Build bogies."]
+	quest.197AC48731EBE7CB.title: "Station"
+	quest.197AC48731EBE7CB.quest_desc: ["Assemble your first train."]
+	quest.03B46CC9B0523451.title: "Signals"
+	quest.03B46CC9B0523451.quest_desc: ["Stop trains crashing."]
+	quest.6439A9EB7D02986F.title: "Conductor"
+	quest.6439A9EB7D02986F.quest_desc: ["Steam 'n' Rails crew."]
+	quest.0F765A5F401CB6DA.title: "Departure Boards"
+	quest.0F765A5F401CB6DA.quest_desc: ["Show the timetable."]
 	quest.23825C07601E4DD7.title: "Physics Assembler"
 	quest.23825C07601E4DD7.quest_desc: ["Turn a build into a moving thing."]
 	quest.5F2E970FD74F1633.title: "Take Flight"
 	quest.5F2E970FD74F1633.quest_desc: ["Propellers for your first airship."]
-	chapter.70F96FD104FE5579.title: "Beyond the Workshop"
+	quest.28505A85304EF63B.title: "Envelope"
+	quest.28505A85304EF63B.quest_desc: ["Cloth for a balloon."]
+	quest.4F968A5B0BE80FDB.title: "Hot Air"
+	quest.4F968A5B0BE80FDB.quest_desc: ["Heat the balloon."]
+	quest.380B72315DBE1549.title: "Helm"
+	quest.380B72315DBE1549.quest_desc: ["Steer it."]
+	quest.039E117B6EB8912B.title: "Instruments"
+	quest.039E117B6EB8912B.quest_desc: ["Know how high you are."]
+	quest.3C10DB2F6770B7BA.title: "Rope Winch"
+	quest.3C10DB2F6770B7BA.quest_desc: ["Lift and tow."]
+	quest.471E9C1519199DFD.title: "Land Vehicles"
+	quest.471E9C1519199DFD.quest_desc: ["Wheels instead of wings."]
+	chapter.0995B455F4B29E6B.title: "Applied Energistics"
 	quest.5D13874D8F9DFA92.title: "Certus Quartz"
-	quest.5D13874D8F9DFA92.quest_desc: ["Start of digital storage."]
+	quest.5D13874D8F9DFA92.quest_desc: ["Start of digital storage. Look for meteorites."]
+	quest.652E166AA17A438F.title: "Meteorite Compass"
+	quest.652E166AA17A438F.quest_desc: ["Find more meteorites."]
+	quest.69DFEC55B9ADA633.title: "Charger"
+	quest.69DFEC55B9ADA633.quest_desc: ["Charge your crystals."]
+	quest.147E7A2D4DD23B8D.title: "Fluix"
+	quest.147E7A2D4DD23B8D.quest_desc: ["The core crystal."]
 	quest.3DCE950B7BEBA36F.title: "Inscriber"
 	quest.3DCE950B7BEBA36F.quest_desc: ["Make processors."]
+	quest.64D0E2906683566E.title: "Processors"
+	quest.64D0E2906683566E.quest_desc: ["The hardest of the three."]
+	quest.43D3A6E2A6701EAC.title: "Power In"
+	quest.43D3A6E2A6701EAC.quest_desc: ["Feed the network."]
+	quest.1B40BE069F86CEEB.title: "ME Drive"
+	quest.1B40BE069F86CEEB.quest_desc: ["Holds storage cells."]
+	quest.07AD01D767FEB1E8.title: "Storage Cell"
+	quest.07AD01D767FEB1E8.quest_desc: ["Room for your items."]
 	quest.09392AE1BC2A3931.title: "Crafting Terminal"
 	quest.09392AE1BC2A3931.quest_desc: ["All your items in one place."]
+	quest.34A88817A655420F.title: "Buses"
+	quest.34A88817A655420F.quest_desc: ["Move items in and out."]
+	quest.7311006C33AC0C9E.title: "ME Controller"
+	quest.7311006C33AC0C9E.quest_desc: ["Needs a lava power cell from the Netherite Monstrosity."]
+	quest.0D01867E2C8C96FC.title: "Pattern Provider"
+	quest.0D01867E2C8C96FC.quest_desc: ["Teach the network recipes."]
+	quest.506CDD804CE927CF.title: "Autocrafting"
+	quest.506CDD804CE927CF.quest_desc: ["Let it craft for you."]
+	quest.0B05E9E7C2F953E7.title: "Wireless"
+	quest.0B05E9E7C2F953E7.quest_desc: ["Your storage in your pocket."]
+	quest.3F1A3F7941F7FAA5.title: "Chemical Storage"
+	quest.3F1A3F7941F7FAA5.quest_desc: ["Mekanism gases in AE2."]
+	chapter.19F3B97B20C71F81.title: "Mekanism"
 	quest.4353B5470EE8F298.title: "Metallurgic Infuser"
 	quest.4353B5470EE8F298.quest_desc: ["Start of Mekanism."]
+	quest.2655F3AA230509F8.title: "Mekanism Steel"
+	quest.2655F3AA230509F8.quest_desc: ["The building material."]
 	quest.0BBE7B568D7743EB.title: "Steel Casing"
 	quest.0BBE7B568D7743EB.quest_desc: ["The frame of bigger machines."]
+	quest.2DE373FB9CB031A0.title: "Enrichment"
+	quest.2DE373FB9CB031A0.quest_desc: ["Double your ore."]
+	quest.5B5FCCB9F6E992B2.title: "Crusher"
+	quest.5B5FCCB9F6E992B2.quest_desc: ["Crush it."]
+	quest.6A2081785B256FBD.title: "Smelter"
+	quest.6A2081785B256FBD.quest_desc: ["Electric furnace."]
+	quest.1646CF4AE55D4F29.title: "Energy Cube"
+	quest.1646CF4AE55D4F29.quest_desc: ["Store power."]
+	quest.07E9DCA29E6A5C6E.title: "Heat Generator"
+	quest.07E9DCA29E6A5C6E.quest_desc: ["First power."]
+	quest.736CF14294A402C1.title: "Solar"
+	quest.736CF14294A402C1.quest_desc: ["Power from the sky."]
+	quest.58071C81942F67F4.title: "Wind"
+	quest.58071C81942F67F4.quest_desc: ["Build it high."]
+	quest.540CBAA376F74422.title: "Electrolysis"
+	quest.540CBAA376F74422.quest_desc: ["Split water."]
+	quest.3CF8F139A351B1BE.title: "Purification"
+	quest.3CF8F139A351B1BE.quest_desc: ["Triple your ore."]
+	quest.7B4091799E04362D.title: "Injection"
+	quest.7B4091799E04362D.quest_desc: ["Quadruple your ore."]
+	quest.0EFC921E11BA51F5.title: "Elite Circuits"
+	quest.0EFC921E11BA51F5.quest_desc: ["Higher tier parts."]
+	quest.256FB2568B23B156.title: "Hydrogen Jetpack"
+	quest.256FB2568B23B156.quest_desc: ["Fly again."]
+	quest.00B8920467DAAAA7.title: "Atomic Disassembler"
+	quest.00B8920467DAAAA7.quest_desc: ["One tool for everything."]
+	quest.1DD3714E879D8DF3.title: "Teleporter"
+	quest.1DD3714E879D8DF3.quest_desc: ["Instant travel."]
 	quest.358DBF15A656AE20.title: "Digital Miner"
-	quest.358DBF15A656AE20.quest_desc: ["Mining without a pickaxe."]
+	quest.358DBF15A656AE20.quest_desc: ["Needs witherite from the Harbinger."]
+	quest.6B1A6A16BD40D79D.title: "Fission"
+	quest.6B1A6A16BD40D79D.quest_desc: ["Handle with care."]
+	quest.48665BE18BC63169.title: "Fusion"
+	quest.48665BE18BC63169.quest_desc: ["The end of the power ladder."]
+	quest.17AE0484C4A14A1D.title: "MekaSuit"
+	quest.17AE0484C4A14A1D.quest_desc: ["The ultimate armour."]
+	chapter_group.02F66DDBABF8DFAE.title: "Life"
+	chapter.1C938FD64BAFA01B.title: "Farm and Kitchen"
+	quest.66C3A8D61288AA8D.title: "Knife"
+	quest.66C3A8D61288AA8D.quest_desc: ["Harvest straw and cut food."]
+	quest.22117D8437C1A8FC.title: "Cutting Board"
+	quest.22117D8437C1A8FC.quest_desc: ["Prepare ingredients."]
+	quest.5EB58CFD8333C989.title: "Stove"
+	quest.5EB58CFD8333C989.quest_desc: ["Somewhere to cook."]
+	quest.364EB457091F4A9F.title: "Cooking Pot"
+	quest.364EB457091F4A9F.quest_desc: ["Stews and more."]
+	quest.5B2F95D84ABCE279.title: "Tomatoes"
+	quest.5B2F95D84ABCE279.quest_desc: ["Find wild crops."]
+	quest.0DE1F5A303D91E92.title: "Rich Soil"
+	quest.0DE1F5A303D91E92.quest_desc: ["Faster crops."]
+	quest.6DE2D33E609D7CEF.title: "Beef Stew"
+	quest.6DE2D33E609D7CEF.quest_desc: ["A hearty meal."]
+	quest.4F78206742F00422.title: "Hamburger"
+	quest.4F78206742F00422.quest_desc: ["Eat well before a boss."]
+	quest.34BFDDDF4B24A338.title: "A Feast"
+	quest.34BFDDDF4B24A338.quest_desc: ["Food to share."]
+	quest.2A8805B4F233B868.title: "Slicer"
+	quest.2A8805B4F233B868.quest_desc: ["Automate the cutting board."]
+	quest.07600C4FAFE16F35.title: "Sprinkler"
+	quest.07600C4FAFE16F35.quest_desc: ["Water and fertilise."]
 	quest.2393C3149BD16CF5.title: "Grow Your Resources"
 	quest.2393C3149BD16CF5.quest_desc: ["Mystical Agriculture starts here."]
 	quest.50FD74D2A877607A.title: "Infusion Altar"
 	quest.50FD74D2A877607A.quest_desc: ["Craft better seeds."]
+	quest.3FAE71F6717F26BD.title: "Prudentium"
+	quest.3FAE71F6717F26BD.quest_desc: ["Tier two."]
+	quest.219023DE067A52E3.title: "Tertium"
+	quest.219023DE067A52E3.quest_desc: ["Tier three."]
+	quest.16C98440E8044AB9.title: "Imperium"
+	quest.16C98440E8044AB9.quest_desc: ["Tier four."]
 	quest.7F9267592611925A.title: "Supremium"
-	quest.7F9267592611925A.quest_desc: ["The top essence tier."]
+	quest.7F9267592611925A.quest_desc: ["Tier five."]
+	quest.19BA1C57FAD6724A.title: "Awakening Altar"
+	quest.19BA1C57FAD6724A.quest_desc: ["Needs ignitium from Ignis."]
+	quest.7C3751C0AE268CE1.title: "Soulium"
+	quest.7C3751C0AE268CE1.quest_desc: ["Capture mob souls."]
+	quest.481FD13A99C0EB5E.title: "Insanium"
+	quest.481FD13A99C0EB5E.quest_desc: ["Beyond supremium."]
 }

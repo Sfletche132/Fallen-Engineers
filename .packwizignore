@@ -1,4 +1,5 @@
 .claude/**
 README.md
+tools/**
 .gitignore
 .gitattributes

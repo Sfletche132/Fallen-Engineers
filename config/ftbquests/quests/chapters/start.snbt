@@ -1,74 +1,25 @@
 {
 	id: "1CE4EAE5C8575E5D"
 	filename: "start"
-	group: ""
+	group: "5F2D17A2FD78B1F6"
 	order_index: 0
+	icon: { id: "travelersbackpack:standard" }
 	default_quest_shape: ""
 	quest_links: []
 	quests: [
-		{
-			id: "23791869C753428B"
-			x: 0.0d
-			y: 0.0d
-			dependencies: []
-			tasks: [{ id: "710528FB555045FA" type: "checkmark" }]
-			rewards: [{ id: "30B26856B8B25CC6" type: "xp_levels" xp_levels: 1 }]
-		}
-		{
-			id: "42FD0C37137E34B1"
-			x: 2.0d
-			y: -1.0d
-			dependencies: ["23791869C753428B"]
-			tasks: [{ id: "3AA88E3F5A7B3619" type: "item" item: { count: 1 id: "travelersbackpack:standard" } }]
-			rewards: [{ id: "3274592D101F928F" type: "xp_levels" xp_levels: 2 }]
-		}
-		{
-			id: "00249A7794AAFE09"
-			x: 2.0d
-			y: 0.0d
-			dependencies: ["23791869C753428B"]
-			tasks: [{ id: "044CEA4253BE336D" type: "item" item: { count: 1 id: "minecraft:campfire" } }]
-			rewards: [{ id: "7FC7E9EC5404B805" type: "xp_levels" xp_levels: 2 }]
-		}
-		{
-			id: "2DA82ABB442FEA4B"
-			x: 2.0d
-			y: 1.0d
-			dependencies: ["23791869C753428B"]
-			tasks: [{ id: "094185796D1E06CF" type: "item" item: { count: 1 id: "minecraft:iron_chestplate" } }]
-			rewards: [{ id: "692E4C0E678314E2" type: "xp_levels" xp_levels: 2 }]
-		}
-		{
-			id: "22D780435DFA7E12"
-			x: 4.0d
-			y: -1.0d
-			dependencies: ["42FD0C37137E34B1"]
-			tasks: [{ id: "3449D5D333DC1380" type: "item" item: { count: 1 id: "crafting_on_a_stick:crafting_table" } }]
-			rewards: [{ id: "76B2B58A963D77DF" type: "xp_levels" xp_levels: 2 }]
-		}
-		{
-			id: "202271160A17AA8B"
-			x: 4.0d
-			y: 0.0d
-			dependencies: ["00249A7794AAFE09"]
-			tasks: [{ id: "14A3B7DB1C66C878" type: "item" item: { count: 1 id: "naturescompass:naturescompass" } }]
-			rewards: [{ id: "4BBFDE52C8B1C842" type: "xp_levels" xp_levels: 2 }]
-		}
-		{
-			id: "2BC1B65B59E278EC"
-			x: 6.0d
-			y: 0.0d
-			dependencies: ["202271160A17AA8B"]
-			tasks: [{ id: "24F863D93D26E07B" type: "item" item: { count: 1 id: "explorerscompass:explorerscompass" } }]
-			rewards: [{ id: "780CBC5AE8981F26" type: "xp_levels" xp_levels: 2 }]
-		}
-		{
-			id: "642CAFC271AFF41B"
-			x: 8.0d
-			y: 0.0d
-			dependencies: ["2BC1B65B59E278EC"]
-			tasks: [{ id: "2D56E47662568A9C" type: "item" item: { count: 1 id: "waystones:waystone" } }]
-			rewards: [{ id: "0A001567827B3766" type: "xp_levels" xp_levels: 2 }]
-		}
+		{ id: "23791869C753428B" x: 0.0d y: 5.25d dependencies: [] tasks: [{ id: "710528FB555045FA" type: "checkmark" }] rewards: [{ id: "30B26856B8B25CC6" type: "xp_levels" xp_levels: 2 } { id: "5FE7684DE39676AD" type: "item" item: { count: 1 id: "minecraft:bread" } count: 8 }] }
+		{ id: "42FD0C37137E34B1" x: 2.0d y: 1.5d dependencies: ["23791869C753428B"] tasks: [{ id: "3AA88E3F5A7B3619" type: "item" item: { count: 1 id: "travelersbackpack:standard" } }] rewards: [{ id: "3274592D101F928F" type: "xp_levels" xp_levels: 2 } { id: "544F5F310552B683" type: "item" item: { count: 1 id: "minecraft:torch" } count: 16 }] }
+		{ id: "49D6BF27280DBDD2" x: 4.0d y: 0.0d dependencies: ["42FD0C37137E34B1"] tasks: [{ id: "6542E051A064770F" type: "item" item: { count: 1 id: "travelersbackpack:iron_tier_upgrade" } }] rewards: [{ id: "0F0275A257F61CBD" type: "xp_levels" xp_levels: 2 } { id: "7D118BC2A0AC74FA" type: "item" item: { count: 1 id: "minecraft:iron_ingot" } count: 4 }] }
+		{ id: "1227A9929E8BF941" x: 4.0d y: 1.5d dependencies: ["42FD0C37137E34B1"] tasks: [{ id: "2609D93776B8495E" type: "item" item: { count: 1 id: "travelersbackpack:crafting_upgrade" } }] rewards: [{ id: "20AEB535ED1F5C84" type: "xp_levels" xp_levels: 2 } { id: "674D575A395F4078" type: "item" item: { count: 1 id: "minecraft:bread" } count: 8 }] }
+		{ id: "22D780435DFA7E12" x: 4.0d y: 3.0d dependencies: ["42FD0C37137E34B1"] tasks: [{ id: "3449D5D333DC1380" type: "item" item: { count: 1 id: "crafting_on_a_stick:crafting_table" } }] rewards: [{ id: "76B2B58A963D77DF" type: "xp_levels" xp_levels: 2 } { id: "0CCFAA9CC2C7F896" type: "item" item: { count: 1 id: "minecraft:torch" } count: 16 }] }
+		{ id: "00249A7794AAFE09" x: 2.0d y: 4.5d dependencies: ["23791869C753428B"] tasks: [{ id: "044CEA4253BE336D" type: "item" item: { count: 1 id: "minecraft:campfire" } }] rewards: [{ id: "7FC7E9EC5404B805" type: "xp_levels" xp_levels: 2 } { id: "0230EB502119B6B4" type: "item" item: { count: 1 id: "minecraft:iron_ingot" } count: 4 }] }
+		{ id: "0A9F78C865F99A89" x: 4.0d y: 4.5d dependencies: ["00249A7794AAFE09"] tasks: [{ id: "6FC99AFCCA7235E9" type: "item" item: { count: 1 id: "comforts:sleeping_bag_white" } }] rewards: [{ id: "05283BF80C324A78" type: "xp_levels" xp_levels: 2 } { id: "6F4F8D741D269215" type: "item" item: { count: 1 id: "minecraft:bread" } count: 8 }] }
+		{ id: "2DA82ABB442FEA4B" x: 2.0d y: 6.75d dependencies: ["23791869C753428B"] tasks: [{ id: "094185796D1E06CF" type: "item" item: { count: 1 id: "minecraft:iron_chestplate" } }] rewards: [{ id: "692E4C0E678314E2" type: "xp_levels" xp_levels: 2 } { id: "115A7246DCC81607" type: "item" item: { count: 1 id: "minecraft:torch" } count: 16 }] }
+		{ id: "67EF4376E0F80CC5" x: 4.0d y: 6.0d dependencies: ["2DA82ABB442FEA4B"] tasks: [{ id: "2AEE10C74890B0A3" type: "item" item: { count: 1 id: "magnumtorch:diamond_magnum_torch" } }] rewards: [{ id: "5E5FB493E0282CD6" type: "xp_levels" xp_levels: 2 } { id: "0E50B72AD833F32D" type: "item" item: { count: 1 id: "minecraft:iron_ingot" } count: 4 }] }
+		{ id: "2AB304D2BFFA6AB2" x: 4.0d y: 7.5d dependencies: ["2DA82ABB442FEA4B"] tasks: [{ id: "4786E9D665E8E5E5" type: "item" item: { count: 1 id: "ironchest:iron_chest" } }] rewards: [{ id: "1EE68FA12AF66DD6" type: "xp_levels" xp_levels: 2 } { id: "75A21727168D56AD" type: "item" item: { count: 1 id: "minecraft:bread" } count: 8 }] }
+		{ id: "202271160A17AA8B" x: 2.0d y: 9.0d dependencies: ["23791869C753428B"] tasks: [{ id: "14A3B7DB1C66C878" type: "item" item: { count: 1 id: "naturescompass:naturescompass" } }] rewards: [{ id: "4BBFDE52C8B1C842" type: "xp_levels" xp_levels: 2 } { id: "67880E3663FBF047" type: "item" item: { count: 1 id: "minecraft:torch" } count: 16 }] }
+		{ id: "2BC1B65B59E278EC" x: 4.0d y: 9.0d dependencies: ["202271160A17AA8B"] tasks: [{ id: "24F863D93D26E07B" type: "item" item: { count: 1 id: "explorerscompass:explorerscompass" } }] rewards: [{ id: "780CBC5AE8981F26" type: "xp_levels" xp_levels: 2 } { id: "6D6ABE8ED3E80360" type: "item" item: { count: 1 id: "minecraft:iron_ingot" } count: 4 }] }
+		{ id: "642CAFC271AFF41B" x: 6.0d y: 9.0d dependencies: ["2BC1B65B59E278EC"] tasks: [{ id: "2D56E47662568A9C" type: "item" item: { count: 1 id: "waystones:waystone" } }] rewards: [{ id: "0A001567827B3766" type: "xp_levels" xp_levels: 2 } { id: "1745E04F0B4019C9" type: "item" item: { count: 1 id: "minecraft:bread" } count: 8 }] }
+		{ id: "75B80B7C2F3FFF51" x: 8.0d y: 9.0d dependencies: ["642CAFC271AFF41B"] tasks: [{ id: "343C268FBE85FC26" type: "item" item: { count: 1 id: "waystones:warp_stone" } }] rewards: [{ id: "66A504D7F1BDBE59" type: "xp_levels" xp_levels: 2 } { id: "123FEDB271DBF1D2" type: "item" item: { count: 1 id: "minecraft:torch" } count: 16 }] }
 	]
 }

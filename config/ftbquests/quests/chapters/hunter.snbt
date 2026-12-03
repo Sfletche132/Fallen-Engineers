@@ -1,106 +1,32 @@
 {
 	id: "50FEEFA46FFF7746"
 	filename: "hunter"
-	group: ""
+	group: "5F2D17A2FD78B1F6"
 	order_index: 1
+	icon: { id: "cataclysm:monstrous_helm" }
 	default_quest_shape: ""
 	quest_links: []
 	quests: [
-		{
-			id: "3AF856B7E9B3C9CC"
-			x: 0.0d
-			y: 0.0d
-			dependencies: ["23791869C753428B"]
-			tasks: [{ id: "29D0684055748B3B" type: "item" item: { count: 1 id: "epicfight:iron_tachi" } }]
-			rewards: [{ id: "59ABC81CBC1A1F58" type: "xp_levels" xp_levels: 2 }]
-		}
-		{
-			id: "567BED689E359D40"
-			x: 2.0d
-			y: 0.0d
-			dependencies: ["3AF856B7E9B3C9CC"]
-			tasks: [{ id: "6C4143D4D94DFC14" type: "kill" entity: "mowziesmobs:ferrous_wroughtnaut" value: 1L }]
-			rewards: [{ id: "11CEB11DD05D5F11" type: "xp_levels" xp_levels: 10 }]
-		}
-		{
-			id: "6CCB44FE32888962"
-			x: 4.0d
-			y: -1.0d
-			dependencies: ["567BED689E359D40"]
-			tasks: [{ id: "7DA6E32E09076BDA" type: "kill" entity: "mowziesmobs:frostmaw" value: 1L }]
-			rewards: [{ id: "7B97ACA28A44AD43" type: "xp_levels" xp_levels: 10 }]
-		}
-		{
-			id: "17B4E4DFEDECFCB0"
-			x: 4.0d
-			y: 1.0d
-			dependencies: ["567BED689E359D40"]
-			tasks: [{ id: "1A069D022418A800" type: "kill" entity: "mowziesmobs:umvuthi" value: 1L }]
-			rewards: [{ id: "1CBA1D20B97F4CA2" type: "xp_levels" xp_levels: 10 }]
-		}
-		{
-			id: "5DA4ACCC8EDBEA41"
-			x: 6.0d
-			y: 0.0d
-			dependencies: ["6CCB44FE32888962" "17B4E4DFEDECFCB0"]
-			tasks: [{ id: "32A73B418184E765" type: "kill" entity: "cataclysm:netherite_monstrosity" value: 1L }]
-			rewards: [{ id: "7A5EE7F9BEEC3766" type: "xp_levels" xp_levels: 10 }]
-		}
-		{
-			id: "4A68075717C53591"
-			x: 8.0d
-			y: -1.0d
-			dependencies: ["5DA4ACCC8EDBEA41"]
-			tasks: [{ id: "7E1EEA81344B4222" type: "kill" entity: "cataclysm:ignis" value: 1L }]
-			rewards: [{ id: "04F7858E66A0D61D" type: "xp_levels" xp_levels: 10 }]
-		}
-		{
-			id: "6A94B0D67B1B75B7"
-			x: 8.0d
-			y: 1.0d
-			dependencies: ["5DA4ACCC8EDBEA41"]
-			tasks: [{ id: "41AF638384C4B9D1" type: "kill" entity: "cataclysm:ender_guardian" value: 1L }]
-			rewards: [{ id: "3658D50980EB6BEE" type: "xp_levels" xp_levels: 10 }]
-		}
-		{
-			id: "21CBA637AB312EFB"
-			x: 10.0d
-			y: 0.0d
-			dependencies: ["4A68075717C53591" "6A94B0D67B1B75B7"]
-			tasks: [{ id: "6DFEF9DA93964F9D" type: "kill" entity: "cataclysm:the_harbinger" value: 1L }]
-			rewards: [{ id: "4A6B5E349D0CD686" type: "xp_levels" xp_levels: 10 }]
-		}
-		{
-			id: "2C06111FBD3A1EF6"
-			x: 12.0d
-			y: -2.0d
-			dependencies: ["21CBA637AB312EFB"]
-			tasks: [{ id: "4F024382B554830D" type: "kill" entity: "cataclysm:ancient_remnant" value: 1L }]
-			rewards: [{ id: "24A6D7A2BD95013B" type: "xp_levels" xp_levels: 10 }]
-		}
-		{
-			id: "7FBE78B2CCFCC437"
-			x: 12.0d
-			y: -1.0d
-			dependencies: ["21CBA637AB312EFB"]
-			tasks: [{ id: "202F7BB87E9B94CE" type: "kill" entity: "cataclysm:the_leviathan" value: 1L }]
-			rewards: [{ id: "16C60CAE57341854" type: "xp_levels" xp_levels: 10 }]
-		}
-		{
-			id: "7B046D8D4AA699FD"
-			x: 12.0d
-			y: 1.0d
-			dependencies: ["21CBA637AB312EFB"]
-			tasks: [{ id: "416167556F1FC716" type: "kill" entity: "cataclysm:maledictus" value: 1L }]
-			rewards: [{ id: "25E1DD8A1EC4AB1F" type: "xp_levels" xp_levels: 10 }]
-		}
-		{
-			id: "56C6B30D89E59784"
-			x: 12.0d
-			y: 2.0d
-			dependencies: ["21CBA637AB312EFB"]
-			tasks: [{ id: "0F43D46D43DDA2C2" type: "kill" entity: "cataclysm:scylla" value: 1L }]
-			rewards: [{ id: "562AA58833B13499" type: "xp_levels" xp_levels: 10 }]
-		}
+		{ id: "3AF856B7E9B3C9CC" x: 0.0d y: 9.0d dependencies: ["23791869C753428B"] tasks: [{ id: "29D0684055748B3B" type: "item" item: { count: 1 id: "epicfight:iron_tachi" } }] rewards: [{ id: "59ABC81CBC1A1F58" type: "xp_levels" xp_levels: 2 } { id: "7A1367BE4B01EF0D" type: "item" item: { count: 1 id: "minecraft:golden_apple" } count: 2 }] }
+		{ id: "0295AA46FFC25A02" x: 2.0d y: 0.0d dependencies: ["3AF856B7E9B3C9CC"] tasks: [{ id: "7E29A53CF3D0F4C9" type: "kill" entity: "mowziesmobs:foliaath" value: 1L }] rewards: [{ id: "4111FEE93781E687" type: "xp_levels" xp_levels: 10 } { id: "25C029787D5D9FBB" type: "item" item: { count: 1 id: "minecraft:cooked_beef" } count: 16 }] }
+		{ id: "567BED689E359D40" x: 2.0d y: 8.25d dependencies: ["3AF856B7E9B3C9CC"] tasks: [{ id: "6C4143D4D94DFC14" type: "kill" entity: "mowziesmobs:ferrous_wroughtnaut" value: 1L }] rewards: [{ id: "11CEB11DD05D5F11" type: "xp_levels" xp_levels: 10 } { id: "5B836D5B68275D3E" type: "item" item: { count: 1 id: "minecraft:diamond" } count: 2 }] }
+		{ id: "25C0CE46099CA988" x: 4.0d y: 1.5d dependencies: ["567BED689E359D40"] tasks: [{ id: "2126192013735D16" type: "item" item: { count: 1 id: "mowziesmobs:wrought_axe" } }] rewards: [{ id: "4C32FAC67A146B9A" type: "xp_levels" xp_levels: 2 } { id: "055252FD8DAFCAD9" type: "item" item: { count: 1 id: "minecraft:golden_apple" } count: 2 }] }
+		{ id: "6CCB44FE32888962" x: 4.0d y: 8.25d dependencies: ["567BED689E359D40"] tasks: [{ id: "7DA6E32E09076BDA" type: "kill" entity: "mowziesmobs:frostmaw" value: 1L }] rewards: [{ id: "7B97ACA28A44AD43" type: "xp_levels" xp_levels: 10 } { id: "11983F1E3C77E751" type: "item" item: { count: 1 id: "minecraft:cooked_beef" } count: 16 }] }
+		{ id: "17B4E4DFEDECFCB0" x: 4.0d y: 15.0d dependencies: ["567BED689E359D40"] tasks: [{ id: "1A069D022418A800" type: "kill" entity: "mowziesmobs:umvuthi" value: 1L }] rewards: [{ id: "1CBA1D20B97F4CA2" type: "xp_levels" xp_levels: 10 } { id: "7665B8E81BFD1D75" type: "item" item: { count: 1 id: "minecraft:diamond" } count: 2 }] }
+		{ id: "5C06A7775570A1B1" x: 2.0d y: 16.5d dependencies: ["3AF856B7E9B3C9CC"] tasks: [{ id: "74BBF9E45E5804E9" type: "kill" entity: "cataclysm:ender_golem" value: 1L }] rewards: [{ id: "04D12468FEB456F7" type: "xp_levels" xp_levels: 10 } { id: "180BBC4168359764" type: "item" item: { count: 1 id: "minecraft:golden_apple" } count: 2 }] }
+		{ id: "7C8F12A078A7A881" x: 2.0d y: 18.0d dependencies: ["3AF856B7E9B3C9CC"] tasks: [{ id: "01A893011B792D5B" type: "kill" entity: "cataclysm:ignited_revenant" value: 1L }] rewards: [{ id: "294E54C1BBA13209" type: "xp_levels" xp_levels: 10 } { id: "342C77DE278E71CD" type: "item" item: { count: 1 id: "minecraft:cooked_beef" } count: 16 }] }
+		{ id: "5DA4ACCC8EDBEA41" x: 6.0d y: 8.25d dependencies: ["6CCB44FE32888962" "17B4E4DFEDECFCB0"] tasks: [{ id: "32A73B418184E765" type: "kill" entity: "cataclysm:netherite_monstrosity" value: 1L }] rewards: [{ id: "7A5EE7F9BEEC3766" type: "xp_levels" xp_levels: 10 } { id: "52EC7B41A0EB3D3B" type: "item" item: { count: 1 id: "minecraft:diamond" } count: 2 }] }
+		{ id: "187AEF3F2476B25B" x: 8.0d y: 3.0d dependencies: ["5DA4ACCC8EDBEA41"] tasks: [{ id: "49DEB922688F8A8F" type: "item" item: { count: 1 id: "cataclysm:infernal_forge" } }] rewards: [{ id: "7271A2A6E0395E01" type: "xp_levels" xp_levels: 2 } { id: "3E876FC68DE2B804" type: "item" item: { count: 1 id: "minecraft:golden_apple" } count: 2 }] }
+		{ id: "2024CFE5DB0F3CBD" x: 8.0d y: 4.5d dependencies: ["5DA4ACCC8EDBEA41"] tasks: [{ id: "3674EEA99CD03168" type: "item" item: { count: 1 id: "cataclysm:lava_power_cell" } count: 8L }] rewards: [{ id: "65F136409B212DB0" type: "xp_levels" xp_levels: 2 } { id: "2924DE6DD5F43CB3" type: "item" item: { count: 1 id: "minecraft:cooked_beef" } count: 16 }] }
+		{ id: "4A68075717C53591" x: 8.0d y: 7.875d dependencies: ["5DA4ACCC8EDBEA41"] tasks: [{ id: "7E1EEA81344B4222" type: "kill" entity: "cataclysm:ignis" value: 1L }] rewards: [{ id: "04F7858E66A0D61D" type: "xp_levels" xp_levels: 10 } { id: "557C447F0EB15020" type: "item" item: { count: 1 id: "minecraft:diamond" } count: 2 }] }
+		{ id: "392453AA22E6573C" x: 10.0d y: 6.0d dependencies: ["4A68075717C53591"] tasks: [{ id: "3203FBC5E7CFBC5F" type: "item" item: { count: 1 id: "cataclysm:ignitium_chestplate" } }] rewards: [{ id: "264E1C2DA358928E" type: "xp_levels" xp_levels: 2 } { id: "55F7AE153C5FEB95" type: "item" item: { count: 1 id: "minecraft:golden_apple" } count: 2 }] }
+		{ id: "6A94B0D67B1B75B7" x: 8.0d y: 13.5d dependencies: ["5DA4ACCC8EDBEA41"] tasks: [{ id: "41AF638384C4B9D1" type: "kill" entity: "cataclysm:ender_guardian" value: 1L }] rewards: [{ id: "3658D50980EB6BEE" type: "xp_levels" xp_levels: 10 } { id: "40F36310747C9F20" type: "item" item: { count: 1 id: "minecraft:cooked_beef" } count: 16 }] }
+		{ id: "21CBA637AB312EFB" x: 10.0d y: 9.75d dependencies: ["4A68075717C53591" "6A94B0D67B1B75B7"] tasks: [{ id: "6DFEF9DA93964F9D" type: "kill" entity: "cataclysm:the_harbinger" value: 1L }] rewards: [{ id: "4A6B5E349D0CD686" type: "xp_levels" xp_levels: 10 } { id: "2F0B03C742168D8A" type: "item" item: { count: 1 id: "minecraft:diamond" } count: 2 }] }
+		{ id: "2C06111FBD3A1EF6" x: 12.0d y: 7.5d dependencies: ["21CBA637AB312EFB"] tasks: [{ id: "4F024382B554830D" type: "kill" entity: "cataclysm:ancient_remnant" value: 1L }] rewards: [{ id: "24A6D7A2BD95013B" type: "xp_levels" xp_levels: 10 } { id: "4AF0B71B7A56FD55" type: "item" item: { count: 1 id: "minecraft:golden_apple" } count: 2 }] }
+		{ id: "7FBE78B2CCFCC437" x: 12.0d y: 9.0d dependencies: ["21CBA637AB312EFB"] tasks: [{ id: "202F7BB87E9B94CE" type: "kill" entity: "cataclysm:the_leviathan" value: 1L }] rewards: [{ id: "16C60CAE57341854" type: "xp_levels" xp_levels: 10 } { id: "2749094347169A8F" type: "item" item: { count: 1 id: "minecraft:cooked_beef" } count: 16 }] }
+		{ id: "7B046D8D4AA699FD" x: 12.0d y: 10.5d dependencies: ["21CBA637AB312EFB"] tasks: [{ id: "416167556F1FC716" type: "kill" entity: "cataclysm:maledictus" value: 1L }] rewards: [{ id: "25E1DD8A1EC4AB1F" type: "xp_levels" xp_levels: 10 } { id: "412C4A8C3CD2CAB8" type: "item" item: { count: 1 id: "minecraft:diamond" } count: 2 }] }
+		{ id: "45D96F5AA33E40FB" x: 14.0d y: 10.5d dependencies: ["7B046D8D4AA699FD"] tasks: [{ id: "25FDA25841BC32B1" type: "item" item: { count: 1 id: "cataclysm:cursium_chestplate" } }] rewards: [{ id: "78F659AA6A84F5C5" type: "xp_levels" xp_levels: 2 } { id: "4FCB19B1520BF887" type: "item" item: { count: 1 id: "minecraft:golden_apple" } count: 2 }] }
+		{ id: "56C6B30D89E59784" x: 12.0d y: 12.0d dependencies: ["21CBA637AB312EFB"] tasks: [{ id: "0F43D46D43DDA2C2" type: "kill" entity: "cataclysm:scylla" value: 1L }] rewards: [{ id: "562AA58833B13499" type: "xp_levels" xp_levels: 10 } { id: "5AC0F2DF8361CFF0" type: "item" item: { count: 1 id: "minecraft:cooked_beef" } count: 16 }] }
+		{ id: "49C20A0791151EE6" x: 14.0d y: 7.5d dependencies: ["2C06111FBD3A1EF6" "7FBE78B2CCFCC437" "7B046D8D4AA699FD" "56C6B30D89E59784"] tasks: [{ id: "2665A1BE71E17A8F" type: "advancement" advancement: "cataclysm:kill_all_bosses" criterion: "" }] rewards: [{ id: "77844EFAD5874DC7" type: "xp_levels" xp_levels: 2 } { id: "18FF75CE37E9F319" type: "item" item: { count: 1 id: "minecraft:diamond" } count: 2 }] }
 	]
 }

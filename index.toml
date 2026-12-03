@@ -1,24 +1,52 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/beyond.snbt"
-hash = "bbc20f28529fed0bc34f5df99ee826682104b406a4317b7120a1a34abee87fb3"
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "5d9d19a795bdc64f4c551ca12986087d7643e092cc673c0eb649d00500bf9744"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ae2.snbt"
+hash = "8a01be98ae77460535e0c2af29403ca5be5ab8d03a05ca273f3e201061c3f89f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/arsenal.snbt"
+hash = "9ede8acad51a6ee090565a2c3cd88b4f70aa40b8ee2bb175c9329b260344d438"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/explore.snbt"
+hash = "c7e560abe70c77149083a324352aa2d72dc2164f0a9d9082576ef9078edb4280"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/farm.snbt"
+hash = "39478297ec985f04f15b7c3abb3ede565f8e804f70f6d6da3e6296f1e364d1f8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hunter.snbt"
-hash = "fbfffe1ccc4499d79b2866d2713abfb74c2d3b58918fe6020b39aa66c47f79ee"
+hash = "f81882376a3cf1cc5286bb235e0af752df555c2949b1be837608b6992d9e50f0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/industry.snbt"
+hash = "25adadbeda146982adba6f8edefe276ad98892effcfc50c99d3a35cc78ef02ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
-hash = "3ea6e72a881f263db0e4ef0ddca69c91618068d555e7f06830277cc28932412e"
+hash = "9923214a8bd2b14acacb3acfd02ff42d96dc33e1b76dacb213a7962a7f1eab52"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mekanism.snbt"
+hash = "b3049b550fc2c87ea51fdc5e17b61415bb29641b885a88029c57b7a8f2780d29"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/skies.snbt"
+hash = "755444dcb08a45eb9320224a03928682f66f8c746f09cb07b789554ac15c1cb6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/start.snbt"
-hash = "797672c210a8faf3aaa75f4758c649112503931e835acae827817ddd9cee0c37"
+hash = "8da5c913234b06304d9467e284b926d99464d6a16953436758d85277fd529e43"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop.snbt"
-hash = "dd24e2e46f4fd987e5d4e396d989dea2cf40ad31805e173197062a626d20d0b8"
+hash = "90fe0f019009803e778f64f301c99702cbedacdb124539c7d44d6ecd7d747010"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -26,7 +54,11 @@ hash = "d15749f6e9f9d280a0be18baff4bf225e28271f305196edcc670c78d225d8891"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2fd42102950a338cbd22e8cc972c66ae1efe609945779489e361f2a86f586348"
+hash = "d36a16bb95c4d134547f3e4d2bfc630db99f1b57a89acecdd8a52ffbb63a7e9f"
+
+[[files]]
+file = "kubejs/server_scripts/boss_gates.js"
+hash = "07d183d52b6b9a67f5f8f38cdf99e3a77f680db4211d3366fc5843005a64df8e"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -81,6 +113,11 @@ metafile = true
 [[files]]
 file = "mods/azurelib.pw.toml"
 hash = "657a6084cf1182147733898726828d28583ca4362abd3bdce5b679444a66d17a"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
 metafile = true
 
 [[files]]
@@ -629,6 +666,11 @@ hash = "4023d2b03e2aa543ea666bfdb12fbaa81d921ce1098f12313fcb7a0b15362acd"
 metafile = true
 
 [[files]]
+file = "mods/moreculling.pw.toml"
+hash = "e484cc8f8f03940addbb053b09e9efd2804785d95240719b81393942eb3883d3"
+metafile = true
+
+[[files]]
 file = "mods/mossylib.pw.toml"
 hash = "6709b0b597696d356d737a21a1daaaff04dff783b4cd3d48dc9859466716f79d"
 metafile = true
@@ -661,6 +703,11 @@ metafile = true
 [[files]]
 file = "mods/natures-compass.pw.toml"
 hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
+metafile = true
+
+[[files]]
+file = "mods/noisium.pw.toml"
+hash = "b3e831b3e4d6ddbf23806b0fec6087eca264af1ebc04e747c89024972aaa8607"
 metafile = true
 
 [[files]]
