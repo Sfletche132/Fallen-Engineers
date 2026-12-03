@@ -2,7 +2,7 @@
 	id: "40B60D1AF9B5C9A5"
 	filename: "skies"
 	group: "4D87D8849CDB5240"
-	order_index: 7
+	order_index: 9
 	icon: { id: "aeronautics:propeller_bearing" }
 	default_quest_shape: ""
 	quest_links: []

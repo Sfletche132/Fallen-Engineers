@@ -6,8 +6,31 @@ import hashlib, json, pathlib, glob, os
 # One quest per line: key | parents (space separated) | task | title | description
 # task: item[*N] id, kill id, dim id, biome id, structure id, adv id, check
 CHAPTERS = [
+('Story', 'story', 'The Fallen Engineers', 'minecraft:writable_book', ['minecraft:golden_carrot 8', 'minecraft:experience_bottle 4', 'minecraft:torch 32'], '''
+s_wake|start|check|The Last Log|A people joined magic to machines, then vanished. Read the book you were given.
+s_survey|s_wake compass|check|Survey the Ground|Their roads are gone. A compass will find what is left.
+s_hands|s_survey alloy|check|An Engineer's Hands|Andesite alloy: the first thing every apprentice made.
+s_turn|s_hands press|check|The First Turn|A wheel turns and a press falls. The old craft is not dead.
+s_other|s_hands book|check|The Other Half|The Engineers were casters too. Machines were only half the work.
+s_foundry|s_turn|structure dungeons_arise:foundry|The Cold Foundry|Their furnaces are still standing. Go and see.
+s_nest|s_foundry|structure dungeons_arise:mechanical_nest|The Mechanical Nest|Something here kept building after its makers stopped.
+s_sentry|s_foundry wrought|check|The Iron Sentry|The Wroughtnaut still guards a door nobody will open.
+s_smithy|s_sentry nether|structure cataclysm:soul_black_smith|The Soul Smithy|The first Warden was forged here, and never left.
+s_first|s_smithy monstrosity|check|First Warden|The Monstrosity held the power cells. Take them home.
+s_mind|s_first controller|check|A Mind Wakes|An ME Controller hums. The archive can remember again.
+s_second|s_first ignis|check|Second Warden|Ignis kept the fire that made their metals.
+s_growth|s_second awaken|check|The Awakening|With ignitium the old altar can grow matter again.
+s_factory|s_second|structure cataclysm:ancient_factory|The Ancient Factory|The last works of the Engineers. Something is still on shift.
+s_third|s_factory harbinger|check|Third Warden|The Harbinger was built to protect them. It was built too well.
+s_dig|s_third miner|check|Dig Again|The Digital Miner runs. Nothing under the earth is lost now.
+s_sand|s_third remnant|check|What the Sand Kept|The Remnant remembers a time before the first wheel.
+s_tide|s_third leviathan|check|What the Tide Took|Their harbour city sank in one night. Its guest remains.
+s_cold|s_third maledictus|check|What the Frost Held|Their soldiers did not stop marching when they died.
+s_sky|s_third scylla|check|What the Storm Claimed|They tried to harness the weather. It answered.
+s_end|s_sand s_tide s_cold s_sky allboss|check|The Rebuilder|Every Warden has fallen. The work is yours now.
+'''),
 ('Adventure', 'start', 'Getting Started', 'travelersbackpack:standard', ['minecraft:bread 8', 'minecraft:torch 16', 'minecraft:iron_ingot 4'], '''
-start||check|Welcome|Fight, learn magic, build factories. Tick this to begin.
+start||check|Wake Up|The Engineers are gone. Tick this to take their first log.
 pack|start|item travelersbackpack:standard|Pack Your Bags|A backpack for the road.
 tier|pack|item travelersbackpack:iron_tier_upgrade|Bigger Bag|Upgrade the backpack to iron tier.
 craftup|pack|item travelersbackpack:crafting_upgrade|Crafting Upgrade|A workbench inside your bag.
@@ -17,6 +40,8 @@ sleep|fire|item comforts:sleeping_bag_white|Sleeping Bag|Sleep without moving yo
 armor|start|item minecraft:iron_chestplate|Suit Up|Iron before you go looking for trouble.
 torch|armor|item magnumtorch:diamond_magnum_torch|Keep Them Away|A magnum torch stops monsters spawning around your base.
 chest|armor|item ironchest:iron_chest|Better Storage|Iron chests hold more.
+toms|chest|item toms_storage:inventory_connector|Linked Chests|Tom's Storage joins your chests together.
+tomsterm|toms|item toms_storage:crafting_terminal|One Window|Craft from every linked chest.
 compass|start|item naturescompass:naturescompass|Find Your Way|Search for any biome.
 explorer|compass|item explorerscompass:explorerscompass|Find Trouble|Search for structures and dungeons.
 waystone|explorer|item waystones:waystone|Site of Grace|Place waystones to travel back.
@@ -25,19 +50,19 @@ warp|waystone|item waystones:warp_stone|Warp Stone|Travel to a known waystone fr
 ('Adventure', 'hunter', 'The Path', 'cataclysm:monstrous_helm', ['minecraft:golden_apple 2', 'minecraft:cooked_beef 16', 'minecraft:diamond 2'], '''
 blade|start|item epicfight:iron_tachi|A Real Weapon|Craft an iron tachi.
 foliaath|blade|kill mowziesmobs:foliaath|Foliaath|A hungry plant in the jungle.
-wrought|blade|kill mowziesmobs:ferrous_wroughtnaut|Ferrous Wroughtnaut|Strike when its axe is stuck.
+wrought|blade|kill mowziesmobs:ferrous_wroughtnaut|Ferrous Wroughtnaut|An old sentry, still on watch. Strike when its axe is stuck.
 wroughtaxe|wrought|item mowziesmobs:wrought_axe|Its Own Axe|Claim the Wroughtnaut's weapon.
 frost|wrought|kill mowziesmobs:frostmaw|Frostmaw|A sleeping giant of the snow.
 umvuthi|wrought|kill mowziesmobs:umvuthi|Umvuthi|The sun chief of the savanna.
 golem|blade|kill cataclysm:ender_golem|Ender Golem|Found in the Ruined Citadel, in the End.
 revenant|blade|kill cataclysm:ignited_revenant|Ignited Revenant|A shielded guard of the Nether.
-monstrosity|frost umvuthi|kill cataclysm:netherite_monstrosity|Netherite Monstrosity|Deep in the Nether. Drops the cells needed for an ME Controller.
+monstrosity|frost umvuthi|kill cataclysm:netherite_monstrosity|Netherite Monstrosity|First Warden, in the Soul Black Smith. Its cells power the ME Controller.
 infernal|monstrosity|item cataclysm:infernal_forge|Infernal Forge|The Monstrosity's hammer.
 cells|monstrosity|item*8 cataclysm:lava_power_cell|Power Cells|Keep some for your network.
-ignis|monstrosity|kill cataclysm:ignis|Ignis|Keeper of the burning arena. Drops ignitium, needed for the Awakening Altar.
+ignis|monstrosity|kill cataclysm:ignis|Ignis|Second Warden, keeper of the old fire. Ignitium builds the Awakening Altar.
 ignitium|ignis|item cataclysm:ignitium_chestplate|Ignitium Armour|Wear the fire.
 guardian|monstrosity|kill cataclysm:ender_guardian|Ender Guardian|Waiting beyond the End.
-harbinger|ignis guardian|kill cataclysm:the_harbinger|The Harbinger|Its witherite is needed for the Digital Miner.
+harbinger|ignis guardian|kill cataclysm:the_harbinger|The Harbinger|Third Warden, in the Ancient Factory. Its witherite builds the Digital Miner.
 remnant|harbinger|kill cataclysm:ancient_remnant|Ancient Remnant|Something old under the sand.
 leviathan|harbinger|kill cataclysm:the_leviathan|The Leviathan|It waits in the deep.
 maledictus|harbinger|kill cataclysm:maledictus|Maledictus|A cursed champion of the frozen dead.
@@ -109,8 +134,31 @@ castle|keep|structure nova_structures:lone_citadel|Lone Citadel|A castle by itse
 ship|keep|structure dungeons_arise_seven_seas:victory_frigate|Set Sail|Find a frigate at sea.
 bounty|start|item bountiful:bountyboard|Bounty Board|Take jobs for rewards. Villages have them.
 '''),
+('Adventure', 'ruins', 'Ruins of the Old World', 'minecraft:chiseled_stone_bricks', ['minecraft:cooked_porkchop 16', 'minecraft:arrow 32', 'minecraft:emerald 4'], '''
+r_zombie|explorer|structure betterdungeons:zombie_dungeon|Zombie Dungeon|A small place to start.
+r_skeleton|r_zombie|structure betterdungeons:skeleton_dungeon|Skeleton Dungeon|Bring a shield.
+r_spider|r_zombie|structure betterdungeons:spider_dungeon|Spider Dungeon|Watch your step in the webs.
+r_stronghold|r_skeleton|structure betterstrongholds:stronghold|Stronghold|A buried library and the way to the End.
+r_monument|r_skeleton|structure betteroceanmonuments:ocean_monument|Ocean Monument|Bring something to breathe with.
+r_fortress|r_skeleton nether|structure betterfortresses:fortress|Nether Fortress|Blazes for your burners.
+r_crypt|r_spider|structure nova_structures:undead_crypt|Undead Crypt|They were not buried deep enough.
+r_creeping|r_crypt|structure nova_structures:creeping_crypt|Creeping Crypt|Quiet. Too quiet.
+r_manor|r_crypt|structure nova_structures:illager_manor|Illager Manor|Someone else moved into the old estates.
+r_toxic|r_crypt|structure nova_structures:toxic_lair|Toxic Lair|Take milk.
+r_conduit|r_monument|structure nova_structures:conduit_ruin|Conduit Ruin|An old lamp under the sea.
+r_icespider|r_creeping|structure irons_spellbooks:ice_spider_den|Ice Spider Den|Cold and many legs.
+r_icebreaker|r_icespider|structure irons_spellbooks:impaled_icebreaker|Impaled Icebreaker|A ship that met something sharper.
+r_coliseum|r_manor|structure dungeons_arise:coliseum|Coliseum|Where they tested their champions.
+r_palace|r_coliseum|structure dungeons_arise:shiraz_palace|Shiraz Palace|Where the guild masters lived.
+r_asylum|r_coliseum|structure dungeons_arise:plague_asylum|Plague Asylum|Not everyone left in time.
+r_thorn|r_coliseum|structure dungeons_arise:thornborn_towers|Thornborn Towers|Nature took these back.
+r_lost|r_palace|structure tlc:lost_castle|The Lost Castle|Rare, huge, and worth the journey.
+r_pyramid|r_lost|structure cataclysm:cursed_pyramid|Cursed Pyramid|The Remnant sleeps below.
+r_prison|r_lost|structure cataclysm:frosted_prison|Frosted Prison|Maledictus waits inside.
+r_acropolis|r_lost|structure cataclysm:acropolis|Acropolis|Scylla's seat above the waves.
+'''),
 ('Engineering', 'workshop', 'Create: Foundations', 'create:cogwheel', ['create:andesite_alloy 16', 'create:zinc_ingot 8', 'create:iron_sheet 8'], '''
-alloy||item create:andesite_alloy|Andesite Alloy|The base of everything Create.
+alloy||item create:andesite_alloy|Andesite Alloy|The first lesson of every Engineer.
 wrench|alloy|item create:wrench|Wrench|Rotate and pick up machines.
 goggles|alloy|item create:goggles|Goggles|See stress and speed.
 wheel|alloy|item create:water_wheel|Rotation|Free power from water.
@@ -160,6 +208,9 @@ jetpack|precision|item create_jetpack:jetpack|Jetpack|Fly on compressed air.
 loader|precision|item create_power_loader:andesite_chunk_loader|Chunk Loader|Keep machines running.
 brake|brass|item create_connected:brake|Brake|More control over your drivetrain.
 battery|brake|item create_connected:charged_kinetic_battery|Kinetic Battery|Store rotation.
+grapple|brass|item create_sa:grapplin_whisk|Grappling Whisk|Swing between your machines.
+pdrill|brass|item create_sa:portable_drill|Portable Drill|A drill you can carry.
+exo|brass|item create_sa:brass_exoskeleton_chestplate|Exoskeleton|The Engineers' working harness.
 '''),
 ('Engineering', 'skies', 'Rails and Skies', 'aeronautics:propeller_bearing', ['create:super_glue 1', 'create:andesite_alloy 16', 'minecraft:phantom_membrane 2'], '''
 track|alloy|item create:track|Tracks|Lay some rail.
@@ -178,7 +229,7 @@ rope|assembler|item simulated:rope_winch|Rope Winch|Lift and tow.
 wheels|assembler|item offroad:wheel_mount|Land Vehicles|Wheels instead of wings.
 '''),
 ('Engineering', 'ae2', 'Applied Energistics', 'ae2:controller', ['ae2:certus_quartz_crystal 8', 'minecraft:redstone 16', 'ae2:silicon 8'], '''
-certus|precision|item ae2:certus_quartz_crystal|Certus Quartz|Start of digital storage. Look for meteorites.
+certus|precision|item ae2:certus_quartz_crystal|Certus Quartz|The Engineers stored memory in crystal. Look for meteorites.
 meteor|certus|item ae2:meteorite_compass|Meteorite Compass|Find more meteorites.
 charger|certus|item ae2:charger|Charger|Charge your crystals.
 fluix|charger|item ae2:fluix_crystal|Fluix|The core crystal.
@@ -196,7 +247,7 @@ wireless|controller|item ae2:wireless_crafting_terminal|Wireless|Your storage in
 chem|drive|item appmek:portable_chemical_cell_1k|Chemical Storage|Mekanism gases in AE2.
 '''),
 ('Engineering', 'mekanism', 'Mekanism', 'mekanism:steel_casing', ['mekanism:ingot_osmium 8', 'minecraft:redstone 16', 'mekanism:alloy_infused 4'], '''
-infuser|precision|item mekanism:metallurgic_infuser|Metallurgic Infuser|Start of Mekanism.
+infuser|precision|item mekanism:metallurgic_infuser|Metallurgic Infuser|Their metalworking, recovered.
 msteel|infuser|item mekanism:ingot_steel|Mekanism Steel|The building material.
 casing|msteel|item mekanism:steel_casing|Steel Casing|The frame of bigger machines.
 enrich|casing|item mekanism:enrichment_chamber|Enrichment|Double your ore.
@@ -218,6 +269,29 @@ fission|elite|item mekanismgenerators:fission_reactor_casing|Fission|Handle with
 fusion|fission|item mekanismgenerators:fusion_reactor_controller|Fusion|The end of the power ladder.
 suit|elite|item mekanism:mekasuit_bodyarmor|MekaSuit|The ultimate armour.
 '''),
+('Life', 'builder', 'Rebuild', 'mcwroofs:spruce_steep_roof', ['minecraft:oak_log 32', 'minecraft:stone_bricks 32', 'minecraft:glass 32'], '''
+b_start|start|check|Raise the Walls|A civilisation needs somewhere to live.
+b_roof|b_start|item mcwroofs:spruce_steep_roof|A Proper Roof|No more flat tops.
+b_gutter|b_roof|item mcwroofs:rain_gutter|Gutters|Keep the rain off the walls.
+b_door|b_start|item mcwdoors:oak_barn_door|Barn Door|Wide enough for a cow.
+b_trapdoor|b_door|item mcwtrpdoors:oak_barn_trapdoor|Matching Hatch|Trapdoors to go with it.
+b_window|b_start|item mcwwindows:oak_window|Windows|Let some light in.
+b_shutter|b_window|item mcwwindows:birch_shutter|Shutters|For stormy nights.
+b_fence|b_start|item mcwfences:oak_picket_fence|Picket Fence|Mark your land.
+b_hedge|b_fence|item mcwfences:spruce_hedge|Hedges|A living wall.
+b_path|b_fence|item mcwpaths:andesite_flagstone|Paving|Roads again, at last.
+b_bridge|b_path|item mcwbridges:stone_brick_bridge|Bridges|Cross what the old world could not.
+b_stairs|b_start|item mcwstairs:oak_loft_stairs|Loft Stairs|Go up in style.
+b_chair|b_start|item mcwfurnitures:oak_chair|Take a Seat|Furniture at last.
+b_desk|b_chair|item mcwfurnitures:oak_desk|Engineer's Desk|Somewhere to draw plans.
+b_sink|b_chair|item mcwfurnitures:oak_kitchen_sink|Kitchen Sink|Everything but, and now that too.
+b_clock|b_desk|item supplementaries:clock_block|Wall Clock|Know when night falls.
+b_globe|b_desk|item supplementaries:globe|Globe|The world you are rebuilding.
+b_safe|b_desk|item supplementaries:safe|Safe|For the things that matter.
+b_catwalk|b_start alloy|item createdeco:andesite_catwalk|Catwalks|Factories need walkways.
+b_lamp|b_catwalk|item createdeco:yellow_brass_lamp|Brass Lamps|Light the works.
+b_copycat|b_catwalk|item copycats:copycat_slope|Copycat Slopes|Any block, any angle.
+'''),
 ('Life', 'farm', 'Farm and Kitchen', 'farmersdelight:cooking_pot', ['minecraft:bone_meal 16', 'minecraft:bread 8', 'minecraft:pumpkin_pie 4'], '''
 knife|start|item farmersdelight:flint_knife|Knife|Harvest straw and cut food.
 board|knife|item farmersdelight:cutting_board|Cutting Board|Prepare ingredients.
@@ -228,6 +302,8 @@ soil|tomato|item farmersdelight:rich_soil|Rich Soil|Faster crops.
 stew|pot|item farmersdelight:beef_stew|Beef Stew|A hearty meal.
 burger|pot|item farmersdelight:hamburger|Hamburger|Eat well before a boss.
 feast|stew burger|item farmersdelight:shepherds_pie_block|A Feast|Food to share.
+lute|feast|item immersive_melodies:lute|Music Again|Play something at the feast.
+piano|lute|item immersive_melodies:piano|Grand Piano|The hall is not finished without one.
 slicer|alloy board|item sliceanddice:slicer|Slicer|Automate the cutting board.
 sprinkler|slicer|item sliceanddice:sprinkler|Sprinkler|Water and fertilise.
 inferium||item mysticalagriculture:inferium_essence|Grow Your Resources|Mystical Agriculture starts here.
@@ -241,6 +317,42 @@ soul|altar|item mysticalagriculture:soulium_ingot|Soulium|Capture mob souls.
 insanium|supremium|item mysticalagradditions:insanium_essence|Insanium|Beyond supremium.
 '''),
 ]
+
+# Story books given as an extra quest reward: quest key | (title, pages). ASCII only; keep pages short enough to fit.
+BOOKS = {
+'start': ('Engineer\'s Log I: Waking', [
+    'If you are reading this, we failed.\n\nWe joined spell to cog and built a world on both. Then, in one season, it fell.',
+    'Our works are ruins now. The strongest of our guardians kept running. We call them Wardens.\n\nEach one holds a part you cannot make.',
+    'Where to begin:\n\nPack a bag. Eat well. Wear iron. Build a campfire.\n\nOpen your quest book. The Story chapter follows our trail.',
+    'The old crafts:\n\nCreate turns the wheels. Spellbooks hold the magic. AE2 and Mekanism hold what we knew.',
+    'The Wardens:\n\nThe Monstrosity holds power for the ME Controller.\n\nIgnis, fire for the Awakening Altar.\n\nThe Harbinger, witherite for the Digital Miner.',
+]),
+'monstrosity': ('Engineer\'s Log II: The Cells', [
+    'We made the Monstrosity to carry our power cells where no person could stand.',
+    'When the grid failed it did what it was told: it kept them safe. From everyone. From us.',
+    'Set a cell in a controller and our archive will wake. Then seek the keeper of the fire.',
+]),
+'ignis': ('Engineer\'s Log III: The Fire', [
+    'Ignis tended the forge that made ignitium. We never asked whether it wished to.',
+    'With that metal we could grow ore from soil. We stopped mining. We stopped needing each other.',
+    'The altar is yours to build. Be wiser with it than we were.\n\nThe factory still runs. Go carefully.',
+]),
+'harbinger': ('Engineer\'s Log IV: The Machine', [
+    'The Harbinger was our answer to every threat. One machine to end all of them.',
+    'It could not tell a threat from a maker. That was the season we fell.',
+    'Its core will drive a miner that never tires.\n\nFour old powers remain: sand, tide, frost and storm.',
+]),
+'allboss': ('Engineer\'s Log V: Rebuild', [
+    'No Warden stands. Nothing of ours is left to stop you, or to help you.',
+    'Build roofs before reactors. Share your table. Do not make a guardian you cannot switch off.',
+    'This log ends here.\n\nWrite the next one yourself.',
+]),
+}
+
+def book(title, pages):
+    # 1.21.1 data component; each page is a JSON text component inside an SNBT string
+    return {'count': 1, 'id': 'minecraft:written_book', 'components': {'"minecraft:written_book_content"': {
+        'title': title, 'author': 'The Engineers', 'pages': [json.dumps(p) for p in pages]}}}
 
 def hid(s):
     return '%016X' % (int(hashlib.sha1(s.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF)
@@ -325,21 +437,24 @@ def main():
             lang['quest.%s.title' % qid] = q['title']
             lang['quest.%s.quest_desc' % qid] = [q['desc']]
             item, count = rewards[n % len(rewards)].split()
+            rewards_out = [
+                {'id': hid('reward:' + q['key']), 'type': 'xp_levels', 'xp_levels': 10 if q['kind'] == 'kill' else 2},
+                {'id': hid('reward:%s:1' % q['key']), 'type': 'item', 'item': {'count': 1, 'id': item}, 'count': int(count)},
+            ]
+            if q['key'] in BOOKS:
+                rewards_out.append({'id': hid('reward:%s:book' % q['key']), 'type': 'item', 'item': book(*BOOKS[q['key']])})
             out.append({
                 'id': qid, 'x': pos[q['key']][0], 'y': float(pos[q['key']][1]),
                 'dependencies': [hid('quest:' + p) for p in q['parents']],
                 'tasks': [task(q)],
-                'rewards': [
-                    {'id': hid('reward:' + q['key']), 'type': 'xp_levels', 'xp_levels': 10 if q['kind'] == 'kill' else 2},
-                    {'id': hid('reward:%s:1' % q['key']), 'type': 'item', 'item': {'count': 1, 'id': item}, 'count': int(count)},
-                ],
+                'rewards': rewards_out,
             })
         body = '\n'.join('\t\t' + snbt(q) for q in out)
         (root / ('chapters/%s.snbt' % ck)).write_text(
             '{\n\tid: "%s"\n\tfilename: "%s"\n\tgroup: "%s"\n\torder_index: %d\n\ticon: { id: "%s" }\n\tdefault_quest_shape: ""\n\tquest_links: []\n\tquests: [\n%s\n\t]\n}\n'
             % (cid, ck, gid, order, icon, body))
     (root / 'chapter_groups.snbt').write_text('{\n\tchapter_groups: %s\n}\n' % snbt([{'id': g} for g in groups]))
-    (root / 'data.snbt').write_text('{\n\tversion: 13\n}\n')
+    (root / 'data.snbt').write_text('{\n\tversion: 13\n\tprogression_mode: "flexible"\n}\n')
     (root / 'lang/en_us.snbt').write_text('{\n' + ''.join('\t%s: %s\n' % (k, snbt(v)) for k, v in lang.items()) + '}\n')
     print(len(CHAPTERS), 'chapters', sum(len(list(parse(c[5]))) for c in CHAPTERS), 'quests')
 

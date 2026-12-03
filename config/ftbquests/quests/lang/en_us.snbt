@@ -1,8 +1,52 @@
 {
+	chapter_group.32BA02140CF3FFA1.title: "Story"
+	chapter.2230BB810606E963.title: "The Fallen Engineers"
+	quest.3F9248B87D6E83CA.title: "The Last Log"
+	quest.3F9248B87D6E83CA.quest_desc: ["A people joined magic to machines, then vanished. Read the book you were given."]
+	quest.22778FF320BE8D90.title: "Survey the Ground"
+	quest.22778FF320BE8D90.quest_desc: ["Their roads are gone. A compass will find what is left."]
+	quest.29E1A2B78B99316E.title: "An Engineer's Hands"
+	quest.29E1A2B78B99316E.quest_desc: ["Andesite alloy: the first thing every apprentice made."]
+	quest.511A494D456AB60B.title: "The First Turn"
+	quest.511A494D456AB60B.quest_desc: ["A wheel turns and a press falls. The old craft is not dead."]
+	quest.1D03D09C6EC762E5.title: "The Other Half"
+	quest.1D03D09C6EC762E5.quest_desc: ["The Engineers were casters too. Machines were only half the work."]
+	quest.668EC2AA1D397FF0.title: "The Cold Foundry"
+	quest.668EC2AA1D397FF0.quest_desc: ["Their furnaces are still standing. Go and see."]
+	quest.2811C96B4FA0D143.title: "The Mechanical Nest"
+	quest.2811C96B4FA0D143.quest_desc: ["Something here kept building after its makers stopped."]
+	quest.0DDF2B3019DF4288.title: "The Iron Sentry"
+	quest.0DDF2B3019DF4288.quest_desc: ["The Wroughtnaut still guards a door nobody will open."]
+	quest.5AC68E159868B025.title: "The Soul Smithy"
+	quest.5AC68E159868B025.quest_desc: ["The first Warden was forged here, and never left."]
+	quest.11F1FC5416DAE09D.title: "First Warden"
+	quest.11F1FC5416DAE09D.quest_desc: ["The Monstrosity held the power cells. Take them home."]
+	quest.2A3A7948CCA1E3DF.title: "A Mind Wakes"
+	quest.2A3A7948CCA1E3DF.quest_desc: ["An ME Controller hums. The archive can remember again."]
+	quest.632E66590A836F36.title: "Second Warden"
+	quest.632E66590A836F36.quest_desc: ["Ignis kept the fire that made their metals."]
+	quest.01BA921A6FD12812.title: "The Awakening"
+	quest.01BA921A6FD12812.quest_desc: ["With ignitium the old altar can grow matter again."]
+	quest.3566DCA57A123690.title: "The Ancient Factory"
+	quest.3566DCA57A123690.quest_desc: ["The last works of the Engineers. Something is still on shift."]
+	quest.5614D9E68A7D005B.title: "Third Warden"
+	quest.5614D9E68A7D005B.quest_desc: ["The Harbinger was built to protect them. It was built too well."]
+	quest.6232BBE241704CE0.title: "Dig Again"
+	quest.6232BBE241704CE0.quest_desc: ["The Digital Miner runs. Nothing under the earth is lost now."]
+	quest.5DDD44674A68015C.title: "What the Sand Kept"
+	quest.5DDD44674A68015C.quest_desc: ["The Remnant remembers a time before the first wheel."]
+	quest.202A9E6D3AC29C38.title: "What the Tide Took"
+	quest.202A9E6D3AC29C38.quest_desc: ["Their harbour city sank in one night. Its guest remains."]
+	quest.3BAB3FA761A7C9B2.title: "What the Frost Held"
+	quest.3BAB3FA761A7C9B2.quest_desc: ["Their soldiers did not stop marching when they died."]
+	quest.30167D0D019FE20B.title: "What the Storm Claimed"
+	quest.30167D0D019FE20B.quest_desc: ["They tried to harness the weather. It answered."]
+	quest.6199B0BC80799BC8.title: "The Rebuilder"
+	quest.6199B0BC80799BC8.quest_desc: ["Every Warden has fallen. The work is yours now."]
 	chapter_group.5F2D17A2FD78B1F6.title: "Adventure"
 	chapter.1CE4EAE5C8575E5D.title: "Getting Started"
-	quest.23791869C753428B.title: "Welcome"
-	quest.23791869C753428B.quest_desc: ["Fight, learn magic, build factories. Tick this to begin."]
+	quest.23791869C753428B.title: "Wake Up"
+	quest.23791869C753428B.quest_desc: ["The Engineers are gone. Tick this to take their first log."]
 	quest.42FD0C37137E34B1.title: "Pack Your Bags"
 	quest.42FD0C37137E34B1.quest_desc: ["A backpack for the road."]
 	quest.49D6BF27280DBDD2.title: "Bigger Bag"
@@ -21,6 +65,10 @@
 	quest.67EF4376E0F80CC5.quest_desc: ["A magnum torch stops monsters spawning around your base."]
 	quest.2AB304D2BFFA6AB2.title: "Better Storage"
 	quest.2AB304D2BFFA6AB2.quest_desc: ["Iron chests hold more."]
+	quest.761F997ED7EFD0A6.title: "Linked Chests"
+	quest.761F997ED7EFD0A6.quest_desc: ["Tom's Storage joins your chests together."]
+	quest.3320E772EFC6B5C0.title: "One Window"
+	quest.3320E772EFC6B5C0.quest_desc: ["Craft from every linked chest."]
 	quest.202271160A17AA8B.title: "Find Your Way"
 	quest.202271160A17AA8B.quest_desc: ["Search for any biome."]
 	quest.2BC1B65B59E278EC.title: "Find Trouble"
@@ -35,7 +83,7 @@
 	quest.0295AA46FFC25A02.title: "Foliaath"
 	quest.0295AA46FFC25A02.quest_desc: ["A hungry plant in the jungle."]
 	quest.567BED689E359D40.title: "Ferrous Wroughtnaut"
-	quest.567BED689E359D40.quest_desc: ["Strike when its axe is stuck."]
+	quest.567BED689E359D40.quest_desc: ["An old sentry, still on watch. Strike when its axe is stuck."]
 	quest.25C0CE46099CA988.title: "Its Own Axe"
 	quest.25C0CE46099CA988.quest_desc: ["Claim the Wroughtnaut's weapon."]
 	quest.6CCB44FE32888962.title: "Frostmaw"
@@ -47,19 +95,19 @@
 	quest.7C8F12A078A7A881.title: "Ignited Revenant"
 	quest.7C8F12A078A7A881.quest_desc: ["A shielded guard of the Nether."]
 	quest.5DA4ACCC8EDBEA41.title: "Netherite Monstrosity"
-	quest.5DA4ACCC8EDBEA41.quest_desc: ["Deep in the Nether. Drops the cells needed for an ME Controller."]
+	quest.5DA4ACCC8EDBEA41.quest_desc: ["First Warden, in the Soul Black Smith. Its cells power the ME Controller."]
 	quest.187AEF3F2476B25B.title: "Infernal Forge"
 	quest.187AEF3F2476B25B.quest_desc: ["The Monstrosity's hammer."]
 	quest.2024CFE5DB0F3CBD.title: "Power Cells"
 	quest.2024CFE5DB0F3CBD.quest_desc: ["Keep some for your network."]
 	quest.4A68075717C53591.title: "Ignis"
-	quest.4A68075717C53591.quest_desc: ["Keeper of the burning arena. Drops ignitium, needed for the Awakening Altar."]
+	quest.4A68075717C53591.quest_desc: ["Second Warden, keeper of the old fire. Ignitium builds the Awakening Altar."]
 	quest.392453AA22E6573C.title: "Ignitium Armour"
 	quest.392453AA22E6573C.quest_desc: ["Wear the fire."]
 	quest.6A94B0D67B1B75B7.title: "Ender Guardian"
 	quest.6A94B0D67B1B75B7.quest_desc: ["Waiting beyond the End."]
 	quest.21CBA637AB312EFB.title: "The Harbinger"
-	quest.21CBA637AB312EFB.quest_desc: ["Its witherite is needed for the Digital Miner."]
+	quest.21CBA637AB312EFB.quest_desc: ["Third Warden, in the Ancient Factory. Its witherite builds the Digital Miner."]
 	quest.2C06111FBD3A1EF6.title: "Ancient Remnant"
 	quest.2C06111FBD3A1EF6.quest_desc: ["Something old under the sand."]
 	quest.7FBE78B2CCFCC437.title: "The Leviathan"
@@ -191,10 +239,53 @@
 	quest.28BE6674E28BBB02.quest_desc: ["Find a frigate at sea."]
 	quest.7CC5B316A0754B75.title: "Bounty Board"
 	quest.7CC5B316A0754B75.quest_desc: ["Take jobs for rewards. Villages have them."]
+	chapter.05EFE263DCE09AA2.title: "Ruins of the Old World"
+	quest.2FD0DCD33EFBDFA5.title: "Zombie Dungeon"
+	quest.2FD0DCD33EFBDFA5.quest_desc: ["A small place to start."]
+	quest.48AC28E77E963C78.title: "Skeleton Dungeon"
+	quest.48AC28E77E963C78.quest_desc: ["Bring a shield."]
+	quest.0879ED7FFE772D87.title: "Spider Dungeon"
+	quest.0879ED7FFE772D87.quest_desc: ["Watch your step in the webs."]
+	quest.5BB8936454530AA5.title: "Stronghold"
+	quest.5BB8936454530AA5.quest_desc: ["A buried library and the way to the End."]
+	quest.78CA6BCDB73A5C0A.title: "Ocean Monument"
+	quest.78CA6BCDB73A5C0A.quest_desc: ["Bring something to breathe with."]
+	quest.6868E49B6944FED7.title: "Nether Fortress"
+	quest.6868E49B6944FED7.quest_desc: ["Blazes for your burners."]
+	quest.225CF30971C4186E.title: "Undead Crypt"
+	quest.225CF30971C4186E.quest_desc: ["They were not buried deep enough."]
+	quest.7F5DC9F34D188CD8.title: "Creeping Crypt"
+	quest.7F5DC9F34D188CD8.quest_desc: ["Quiet. Too quiet."]
+	quest.38881A1802D1BA1B.title: "Illager Manor"
+	quest.38881A1802D1BA1B.quest_desc: ["Someone else moved into the old estates."]
+	quest.4B607A1315504727.title: "Toxic Lair"
+	quest.4B607A1315504727.quest_desc: ["Take milk."]
+	quest.629C5D0CF81D2FC6.title: "Conduit Ruin"
+	quest.629C5D0CF81D2FC6.quest_desc: ["An old lamp under the sea."]
+	quest.7DB5887D1C0D77CA.title: "Ice Spider Den"
+	quest.7DB5887D1C0D77CA.quest_desc: ["Cold and many legs."]
+	quest.0089B9A1BB7AF1C7.title: "Impaled Icebreaker"
+	quest.0089B9A1BB7AF1C7.quest_desc: ["A ship that met something sharper."]
+	quest.77E781D76C07F173.title: "Coliseum"
+	quest.77E781D76C07F173.quest_desc: ["Where they tested their champions."]
+	quest.4CAADE8961FAA080.title: "Shiraz Palace"
+	quest.4CAADE8961FAA080.quest_desc: ["Where the guild masters lived."]
+	quest.23CC01990FEAE3DA.title: "Plague Asylum"
+	quest.23CC01990FEAE3DA.quest_desc: ["Not everyone left in time."]
+	quest.6C50F9FD754E997C.title: "Thornborn Towers"
+	quest.6C50F9FD754E997C.quest_desc: ["Nature took these back."]
+	quest.723C82E9A750AB69.title: "The Lost Castle"
+	quest.723C82E9A750AB69.quest_desc: ["Rare, huge, and worth the journey."]
+	quest.5AB7F37104B1F64B.title: "Cursed Pyramid"
+	quest.5AB7F37104B1F64B.quest_desc: ["The Remnant sleeps below."]
+	quest.59B9A9D0DD09FFDF.title: "Frosted Prison"
+	quest.59B9A9D0DD09FFDF.quest_desc: ["Maledictus waits inside."]
+	quest.3F416CEE5E4C199E.title: "Acropolis"
+	quest.3F416CEE5E4C199E.quest_desc: ["Scylla's seat above the waves."]
 	chapter_group.4D87D8849CDB5240.title: "Engineering"
 	chapter.1A07A3584E9A9D3C.title: "Create: Foundations"
 	quest.210625ECF98DC30F.title: "Andesite Alloy"
-	quest.210625ECF98DC30F.quest_desc: ["The base of everything Create."]
+	quest.210625ECF98DC30F.quest_desc: ["The first lesson of every Engineer."]
 	quest.7CA60C2C1C82F6AA.title: "Wrench"
 	quest.7CA60C2C1C82F6AA.quest_desc: ["Rotate and pick up machines."]
 	quest.5BF87B190E7CB4F7.title: "Goggles"
@@ -290,6 +381,12 @@
 	quest.273B85C86DA90E80.quest_desc: ["More control over your drivetrain."]
 	quest.5D43B215612D1CD8.title: "Kinetic Battery"
 	quest.5D43B215612D1CD8.quest_desc: ["Store rotation."]
+	quest.69103F8F3193019E.title: "Grappling Whisk"
+	quest.69103F8F3193019E.quest_desc: ["Swing between your machines."]
+	quest.0293BAEE9939B4B9.title: "Portable Drill"
+	quest.0293BAEE9939B4B9.quest_desc: ["A drill you can carry."]
+	quest.3B89573C2B5410EB.title: "Exoskeleton"
+	quest.3B89573C2B5410EB.quest_desc: ["The Engineers' working harness."]
 	chapter.40B60D1AF9B5C9A5.title: "Rails and Skies"
 	quest.6B204A3DD43ABA6C.title: "Tracks"
 	quest.6B204A3DD43ABA6C.quest_desc: ["Lay some rail."]
@@ -321,7 +418,7 @@
 	quest.471E9C1519199DFD.quest_desc: ["Wheels instead of wings."]
 	chapter.0995B455F4B29E6B.title: "Applied Energistics"
 	quest.5D13874D8F9DFA92.title: "Certus Quartz"
-	quest.5D13874D8F9DFA92.quest_desc: ["Start of digital storage. Look for meteorites."]
+	quest.5D13874D8F9DFA92.quest_desc: ["The Engineers stored memory in crystal. Look for meteorites."]
 	quest.652E166AA17A438F.title: "Meteorite Compass"
 	quest.652E166AA17A438F.quest_desc: ["Find more meteorites."]
 	quest.69DFEC55B9ADA633.title: "Charger"
@@ -354,7 +451,7 @@
 	quest.3F1A3F7941F7FAA5.quest_desc: ["Mekanism gases in AE2."]
 	chapter.19F3B97B20C71F81.title: "Mekanism"
 	quest.4353B5470EE8F298.title: "Metallurgic Infuser"
-	quest.4353B5470EE8F298.quest_desc: ["Start of Mekanism."]
+	quest.4353B5470EE8F298.quest_desc: ["Their metalworking, recovered."]
 	quest.2655F3AA230509F8.title: "Mekanism Steel"
 	quest.2655F3AA230509F8.quest_desc: ["The building material."]
 	quest.0BBE7B568D7743EB.title: "Steel Casing"
@@ -396,6 +493,49 @@
 	quest.17AE0484C4A14A1D.title: "MekaSuit"
 	quest.17AE0484C4A14A1D.quest_desc: ["The ultimate armour."]
 	chapter_group.02F66DDBABF8DFAE.title: "Life"
+	chapter.509C2B471CAAC641.title: "Rebuild"
+	quest.1E4512579A2FC99B.title: "Raise the Walls"
+	quest.1E4512579A2FC99B.quest_desc: ["A civilisation needs somewhere to live."]
+	quest.2A5B75D73D9CFECB.title: "A Proper Roof"
+	quest.2A5B75D73D9CFECB.quest_desc: ["No more flat tops."]
+	quest.247F8D52FCD2EAE1.title: "Gutters"
+	quest.247F8D52FCD2EAE1.quest_desc: ["Keep the rain off the walls."]
+	quest.7B45B9C6C82C5E74.title: "Barn Door"
+	quest.7B45B9C6C82C5E74.quest_desc: ["Wide enough for a cow."]
+	quest.156B3B031535B284.title: "Matching Hatch"
+	quest.156B3B031535B284.quest_desc: ["Trapdoors to go with it."]
+	quest.48B53CDC96B7E08D.title: "Windows"
+	quest.48B53CDC96B7E08D.quest_desc: ["Let some light in."]
+	quest.7535F7A40C859052.title: "Shutters"
+	quest.7535F7A40C859052.quest_desc: ["For stormy nights."]
+	quest.3A24BAC66DD99BCA.title: "Picket Fence"
+	quest.3A24BAC66DD99BCA.quest_desc: ["Mark your land."]
+	quest.7166E6E98E8BFB1E.title: "Hedges"
+	quest.7166E6E98E8BFB1E.quest_desc: ["A living wall."]
+	quest.1E284C3905FCBA04.title: "Paving"
+	quest.1E284C3905FCBA04.quest_desc: ["Roads again, at last."]
+	quest.77831B863760F0F5.title: "Bridges"
+	quest.77831B863760F0F5.quest_desc: ["Cross what the old world could not."]
+	quest.2242FEDF017A20F0.title: "Loft Stairs"
+	quest.2242FEDF017A20F0.quest_desc: ["Go up in style."]
+	quest.309E0B48FE9C4BBF.title: "Take a Seat"
+	quest.309E0B48FE9C4BBF.quest_desc: ["Furniture at last."]
+	quest.6CFA7F3EEF378956.title: "Engineer's Desk"
+	quest.6CFA7F3EEF378956.quest_desc: ["Somewhere to draw plans."]
+	quest.3C5138FC369CA319.title: "Kitchen Sink"
+	quest.3C5138FC369CA319.quest_desc: ["Everything but, and now that too."]
+	quest.1FAD72816D1C95A2.title: "Wall Clock"
+	quest.1FAD72816D1C95A2.quest_desc: ["Know when night falls."]
+	quest.7FC074450B9BEC9B.title: "Globe"
+	quest.7FC074450B9BEC9B.quest_desc: ["The world you are rebuilding."]
+	quest.32B15AD17438B3CF.title: "Safe"
+	quest.32B15AD17438B3CF.quest_desc: ["For the things that matter."]
+	quest.164674D60653C188.title: "Catwalks"
+	quest.164674D60653C188.quest_desc: ["Factories need walkways."]
+	quest.13FF6B88A800E3C0.title: "Brass Lamps"
+	quest.13FF6B88A800E3C0.quest_desc: ["Light the works."]
+	quest.2E29AE9456C5070B.title: "Copycat Slopes"
+	quest.2E29AE9456C5070B.quest_desc: ["Any block, any angle."]
 	chapter.1C938FD64BAFA01B.title: "Farm and Kitchen"
 	quest.66C3A8D61288AA8D.title: "Knife"
 	quest.66C3A8D61288AA8D.quest_desc: ["Harvest straw and cut food."]
@@ -415,6 +555,10 @@
 	quest.4F78206742F00422.quest_desc: ["Eat well before a boss."]
 	quest.34BFDDDF4B24A338.title: "A Feast"
 	quest.34BFDDDF4B24A338.quest_desc: ["Food to share."]
+	quest.3F029FB9A427CB6F.title: "Music Again"
+	quest.3F029FB9A427CB6F.quest_desc: ["Play something at the feast."]
+	quest.342F4FEB4E2A778C.title: "Grand Piano"
+	quest.342F4FEB4E2A778C.quest_desc: ["The hall is not finished without one."]
 	quest.2A8805B4F233B868.title: "Slicer"
 	quest.2A8805B4F233B868.quest_desc: ["Automate the cutting board."]
 	quest.07600C4FAFE16F35.title: "Sprinkler"

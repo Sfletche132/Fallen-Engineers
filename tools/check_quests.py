@@ -47,6 +47,13 @@ for group, ck, title, icon, rewards, block in Q.CHAPTERS:
         seeds += [p + q['key'] for p in ('quest:', 'task:', 'reward:')] + ['reward:%s:1' % q['key']]
         if q['kind'] != 'check' and q['target'] not in have[q['kind']]:
             errors.append('%s: unknown %s %s' % (q['key'], q['kind'], q['target']))
+for key, (title, pages) in Q.BOOKS.items():
+    seeds.append('reward:%s:book' % key)
+    if key not in quests:
+        errors.append('book on unknown quest ' + key)
+    if len(title) > 32:
+        errors.append(key + ': book title over 32 characters')
+    errors += ['%s: book page too long or not ASCII: %.30s' % (key, p) for p in pages if len(p) > 200 or not p.isascii()]
 seeds += ['group:' + g for g in {c[0] for c in Q.CHAPTERS}]
 if len({Q.hid(s) for s in seeds}) != len(seeds):
     errors.append('duplicate ids')

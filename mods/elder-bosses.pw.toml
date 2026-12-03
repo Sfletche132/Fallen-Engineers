@@ -1,0 +1,13 @@
+name = "Elder Bosses"
+filename = "elder_bosses-neoforge-0.1.7-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aff5f53c3c3e02147c9a6b6844ddb5bd491869d5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9680708
+project-id = 1759189

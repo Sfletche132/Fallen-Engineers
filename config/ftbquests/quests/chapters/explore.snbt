@@ -2,7 +2,7 @@
 	id: "409E2F2CFC4C4323"
 	filename: "explore"
 	group: "5F2D17A2FD78B1F6"
-	order_index: 4
+	order_index: 5
 	icon: { id: "explorerscompass:explorerscompass" }
 	default_quest_shape: ""
 	quest_links: []

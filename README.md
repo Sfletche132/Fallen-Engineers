@@ -14,6 +14,9 @@ Pack URL (works once the repo is public on GitHub):
 
 Mods update on every launch.
 
+## Story
+"The Fallen Engineers": the quest book's Story chapter, plus five log books handed out as quest rewards (read in Scholar's two-page view). Quest and book text lives in `tools/quests.py`.
+
 ## Server setup
 Needs Java 21 and about 8 GB of RAM. Open TCP 25565 (game) and UDP 24454 (voice chat).
 1. Download the [NeoForge 21.1.268 installer](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar) and run `java -jar neoforge-21.1.268-installer.jar --installServer` in an empty folder.

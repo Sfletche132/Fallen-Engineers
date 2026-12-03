@@ -1,0 +1,13 @@
+name = "Frieren Flight - Iron's Spells"
+filename = "zoltraak_cinematic-neoforge-1.21.1-2.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "856b0f7e5e8dd405d68bb0b953bd2565a9b990d7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9747173
+project-id = 1706277

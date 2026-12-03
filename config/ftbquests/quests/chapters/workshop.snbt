@@ -2,7 +2,7 @@
 	id: "1A07A3584E9A9D3C"
 	filename: "workshop"
 	group: "4D87D8849CDB5240"
-	order_index: 5
+	order_index: 7
 	icon: { id: "create:cogwheel" }
 	default_quest_shape: ""
 	quest_links: []

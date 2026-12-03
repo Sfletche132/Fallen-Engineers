@@ -2,7 +2,7 @@
 	id: "062D7972F5CD5F83"
 	filename: "arsenal"
 	group: "5F2D17A2FD78B1F6"
-	order_index: 2
+	order_index: 3
 	icon: { id: "simplyswords:diamond_claymore" }
 	default_quest_shape: ""
 	quest_links: []

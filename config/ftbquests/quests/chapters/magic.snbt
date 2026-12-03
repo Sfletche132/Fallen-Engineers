@@ -2,7 +2,7 @@
 	id: "1E3F405735D3140E"
 	filename: "magic"
 	group: "5F2D17A2FD78B1F6"
-	order_index: 3
+	order_index: 4
 	icon: { id: "irons_spellbooks:iron_spell_book" }
 	default_quest_shape: ""
 	quest_links: []

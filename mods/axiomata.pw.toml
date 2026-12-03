@@ -1,0 +1,13 @@
+name = "Axiomata"
+filename = "axiomata-neoforge-0.1.0-beta.10+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VHAvNpmA/versions/XWpd6HDN/axiomata-neoforge-0.1.0-beta.10%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "c6e1aa8cb2cdf45a3583e5c352a43e0bc743811bee9956838d7db398b545914ad4f4ca69394e41ef1f4f7189d8bc1ad0b81cdcbd30108ade517b4f9d91708a07"
+
+[update]
+[update.modrinth]
+mod-id = "VHAvNpmA"
+version = "XWpd6HDN"

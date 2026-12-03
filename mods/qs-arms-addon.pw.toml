@@ -1,0 +1,13 @@
+name = "Q's artifices and additions"
+filename = "qs_arms_addon-1.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "db62946ab6a591e86bdad800e846445eba25fd6f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9831881
+project-id = 1785778

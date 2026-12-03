@@ -2,7 +2,7 @@
 	id: "36CE871DBD914E23"
 	filename: "industry"
 	group: "4D87D8849CDB5240"
-	order_index: 6
+	order_index: 8
 	icon: { id: "tfmg:steel_ingot" }
 	default_quest_shape: ""
 	quest_links: []
@@ -31,5 +31,8 @@
 		{ id: "6244BC29B527317A" x: 0.0d y: 12.0d dependencies: ["54548278824F61F1"] tasks: [{ id: "2D5058592E598146" type: "item" item: { count: 1 id: "create_power_loader:andesite_chunk_loader" } }] rewards: [{ id: "7A002BAF0622B042" type: "xp_levels" xp_levels: 2 } { id: "6D3E74BD61EC1CCE" type: "item" item: { count: 1 id: "create:zinc_ingot" } count: 16 }] }
 		{ id: "273B85C86DA90E80" x: 0.0d y: 13.5d dependencies: ["542F4F6916343D21"] tasks: [{ id: "15DC4645C4825ECC" type: "item" item: { count: 1 id: "create_connected:brake" } }] rewards: [{ id: "5ADB1106A7F86666" type: "xp_levels" xp_levels: 2 } { id: "052B05D66EB66EBE" type: "item" item: { count: 1 id: "create:iron_sheet" } count: 12 }] }
 		{ id: "5D43B215612D1CD8" x: 2.0d y: 13.5d dependencies: ["273B85C86DA90E80"] tasks: [{ id: "526877A38B09B65D" type: "item" item: { count: 1 id: "create_connected:charged_kinetic_battery" } }] rewards: [{ id: "6B85D20D2016B151" type: "xp_levels" xp_levels: 2 } { id: "7EEF7CD185A7917C" type: "item" item: { count: 1 id: "minecraft:coal_block" } count: 4 }] }
+		{ id: "69103F8F3193019E" x: 0.0d y: 15.0d dependencies: ["542F4F6916343D21"] tasks: [{ id: "5672186E315C1632" type: "item" item: { count: 1 id: "create_sa:grapplin_whisk" } }] rewards: [{ id: "7871D79B4143BE9B" type: "xp_levels" xp_levels: 2 } { id: "026B6BBB1FB2D1B9" type: "item" item: { count: 1 id: "create:zinc_ingot" } count: 16 }] }
+		{ id: "0293BAEE9939B4B9" x: 0.0d y: 16.5d dependencies: ["542F4F6916343D21"] tasks: [{ id: "4AAB086FEEA3A8A5" type: "item" item: { count: 1 id: "create_sa:portable_drill" } }] rewards: [{ id: "660A2E0E01D2D36F" type: "xp_levels" xp_levels: 2 } { id: "5BF1D7ED91892A23" type: "item" item: { count: 1 id: "create:iron_sheet" } count: 12 }] }
+		{ id: "3B89573C2B5410EB" x: 0.0d y: 18.0d dependencies: ["542F4F6916343D21"] tasks: [{ id: "12BE58C74D015C57" type: "item" item: { count: 1 id: "create_sa:brass_exoskeleton_chestplate" } }] rewards: [{ id: "1386F4725B051723" type: "xp_levels" xp_levels: 2 } { id: "5120F45C3D219F1D" type: "item" item: { count: 1 id: "minecraft:coal_block" } count: 4 }] }
 	]
 }

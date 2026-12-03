@@ -1,0 +1,13 @@
+name = "Siegeworks"
+filename = "siegeworks-neoforge-0.1.0-beta.11+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ipPcxTnH/versions/oodsorDM/siegeworks-neoforge-0.1.0-beta.11%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "914d3c4754b3a4ffeef91a43bd8df18bea073fd2f4d5c45eee21cda090439af16c0b89e33e259042906b30c26ecadfff384290d48c0a74e65e8b5597e4ab146b"
+
+[update]
+[update.modrinth]
+mod-id = "ipPcxTnH"
+version = "oodsorDM"
