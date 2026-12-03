@@ -1,0 +1,13 @@
+name = "Create: Waterparked"
+filename = "create_waterparked-0.2.8-beta-hotfix1-coaster0.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Tyky5agj/versions/stmCORbD/create_waterparked-0.2.8-beta-hotfix1-coaster0.1.5.jar"
+hash-format = "sha512"
+hash = "5726200f74520e82eb8a23b2f05f3e462c3e7f8b626c57ac48e11ec54e2707bf5c3f639e31231ecba23f1611fbb62e1db643c08095baea4bf800379d9c1bd6ac"
+
+[update]
+[update.modrinth]
+mod-id = "Tyky5agj"
+version = "stmCORbD"
