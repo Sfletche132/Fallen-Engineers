@@ -1,4 +1,4 @@
-name = "mc_mod_pack"
+name = "Fallen Engineers"
 author = "Sfletche132"
 version = "0.1.0"
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6e2fb04fec0057a300076273c1ffea9cdb5cce43ac09010bbbd5a8a21e0df391"
+hash = "3b255de54a41ea68fc786feb53057743bbb5ec3235152725f6993f5a1fc55070"
 
 [versions]
 minecraft = "1.21.1"

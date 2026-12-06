@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "e4068288558b814851851e0d92e4ef82f73cfa76a999d113eb112173da98030c"
+hash = "e353b55af5603f11f8bd31e3e9b87aac3ccc51ebd2d60933da8464dad6981c13"
 
 [[files]]
 file = "config/cristellib/dungeons_arise/structure_placement_config.json5"
