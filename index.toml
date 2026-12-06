@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "e353b55af5603f11f8bd31e3e9b87aac3ccc51ebd2d60933da8464dad6981c13"
+hash = "380f29545fb971feb259502dfa2e164358737ef128dc5b9c08bcad5b9739d3bf"
 
 [[files]]
 file = "config/cristellib/dungeons_arise/structure_placement_config.json5"
@@ -103,6 +103,10 @@ hash = "386b0318404124fc17b67fc7e5b19407aa8fbe6d20f414d1d2a417b2f7893ac2"
 [[files]]
 file = "config/towns_and_towers/structure_rarity_new.json5"
 hash = "d5e581e969de23d06173470a8b9b1731f3e436934a97b147afacba1b9640dbd4"
+
+[[files]]
+file = "docs/logo.svg"
+hash = "9bda796fe0185a7f534c639c7540b3b6c5821a48593c3998fad074c4b1da0355"
 
 [[files]]
 file = "kubejs/server_scripts/boss_gates.js"

@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-0.1.0-orange">
+  <img alt="Version" src="https://img.shields.io/badge/version-0.1.1-orange">
   <img alt="Minecraft" src="https://img.shields.io/badge/Minecraft-1.21.1-green">
   <img alt="NeoForge" src="https://img.shields.io/badge/NeoForge-21.1.268-blue">
   <img alt="Mods" src="https://img.shields.io/badge/mods-234-lightgrey">
@@ -33,7 +33,7 @@ See the [changelog](CHANGELOG.md) for what's in each version.
 ## Install
 
 ### Option A: import the file (easiest)
-1. Download `Fallen-Engineers-0.1.0.mrpack` from the [latest release](https://github.com/Sfletche132/Fallen-Engineers/releases/latest).
+1. Download `Fallen-Engineers-0.1.1.mrpack` from the [latest release](https://github.com/Sfletche132/Fallen-Engineers/releases/latest).
 2. In [Prism Launcher](https://prismlauncher.org/): Add Instance > Import, pick the file.
 3. Instance settings: Java 21, 8192 MB maximum memory.
 

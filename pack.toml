@@ -1,12 +1,12 @@
 name = "Fallen Engineers"
 author = "Sfletche132"
-version = "0.1.0"
+version = "0.1.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3b255de54a41ea68fc786feb53057743bbb5ec3235152725f6993f5a1fc55070"
+hash = "d6fa38378a9e3fb1c84c434d83f3890881cede70737740b45ddf9a081578d7e1"
 
 [versions]
 minecraft = "1.21.1"

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 - 2026-12-06
+
+### Changed
+- Pack renamed to Fallen Engineers.
+- New public README and logo.
+
 ## 0.1.0 - 2026-12-06
 
 First release. Minecraft 1.21.1, NeoForge 21.1.268, 234 mods.
