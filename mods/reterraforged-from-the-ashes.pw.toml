@@ -1,0 +1,13 @@
+name = "ReTerraForged: From the Ashes"
+filename = "reterraforged-0.0.35-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1a5a7f4d74298c723b22fb584b4777b74377bd9a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10010210
+project-id = 1749029

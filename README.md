@@ -1,6 +1,12 @@
 # mc_mod_pack
 
-Minecraft 1.21.1, NeoForge 21.1.268. Epic Fight combat, Iron's Spells, bosses and dungeons, Create, AE2, Mekanism.
+**Version 0.1.0** ([changelog](CHANGELOG.md)). Minecraft 1.21.1, NeoForge 21.1.268, 234 mods. Epic Fight combat, Iron's Spells, bosses and dungeons, Create, AE2, Mekanism, ReTerraForged terrain, and a 282-quest book with a story chapter.
+
+## Requirements
+Java 21, about 8 GB of RAM for the game, a 64-bit PC. Voice chat uses Simple Voice Chat.
+
+## Quick start
+Download `mc_mod_pack-0.1.0.mrpack` from the [Releases page](https://github.com/Sfletche132/mc_mod_pack/releases) and import it into Prism Launcher (Add Instance > Import). Or use the auto-updating setup below.
 
 Pack URL (works once the repo is public on GitHub):
 `https://raw.githubusercontent.com/Sfletche132/mc_mod_pack/main/pack.toml`
@@ -25,7 +31,19 @@ Needs Java 21 and about 8 GB of RAM. Open TCP 25565 (game) and UDP 24454 (voice 
 3. Set `-Xmx8G` in `user_jvm_args.txt`, then start with `run.sh` or `run.bat`.
 4. Read the Minecraft EULA and, if you accept it, set `eula=true` in `eula.txt`.
 
+Terrain comes from ReTerraForged. Before the first start of a new server world, put `reterraforged-preset-1.21.1.zip` (from its [GitHub releases](https://github.com/Vladeezyy/reterraforged/releases)) in `world/datapacks/`.
+
 A NeoForge version change in the pack does not update the server; rerun step 1.
+
+## Troubleshooting
+- Crash on start: check Java 21 is selected and memory is 8192 MB.
+- Slow world loading: lower render distance, or turn off Distant Horizons.
+- Shaders are optional; pick one in Video Settings > Shader Packs.
+
+## Releasing
+1. Bump `version` in `pack.toml` and add a section to `CHANGELOG.md`.
+2. `packwiz refresh`, then `packwiz mr export`.
+3. Commit, `git tag v<version>`, push, and attach the `.mrpack` to a GitHub release.
 
 ## Editing the pack
 `packwiz mr add <slug>`, `packwiz update --all`, `packwiz refresh` after hand edits, then commit and push.

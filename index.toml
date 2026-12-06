@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "CHANGELOG.md"
+hash = "e4068288558b814851851e0d92e4ef82f73cfa76a999d113eb112173da98030c"
+
+[[files]]
 file = "config/cristellib/dungeons_arise/structure_placement_config.json5"
 hash = "ae396cde91ece6cb6ca6234a9cba7a1a47869181fa7ae5a22daf83e9550d4f45"
 
@@ -91,10 +95,6 @@ hash = "c6c35d4c9a1f22032b3f79259fcbfc50e80f3e68c24bd2da9b113ed82e9991b4"
 [[files]]
 file = "config/moogs_structures.json"
 hash = "9723571ca5623c92cf1b769b572b4c63d9cd032e99d640835dd294a3d7ff93bb"
-
-[[files]]
-file = "config/tectonic.json"
-hash = "3dc4b6a072f9afa7e63557ee9781f717a10b4f251e01eb4ae1b1859f09858f1f"
 
 [[files]]
 file = "config/terrablender.toml"
@@ -619,6 +619,11 @@ hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
 metafile = true
 
 [[files]]
+file = "mods/ftb-ultimine-forge.pw.toml"
+hash = "3529bc9c3a7b54933869be1d1d84a948d091c3d6064bbb6b17874d7c153b4dca"
+metafile = true
+
+[[files]]
 file = "mods/fusion-connected-textures.pw.toml"
 hash = "108739f2fdaa6a885a3217ae692b2521ab10b8e71fa1222c67274ea0562649a5"
 metafile = true
@@ -1029,6 +1034,11 @@ hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
 metafile = true
 
 [[files]]
+file = "mods/reterraforged-from-the-ashes.pw.toml"
+hash = "55b685accfceb6171e6d1f8c80a88f8064495682411fa1b91c68a30a5b8e86ca"
+metafile = true
+
+[[files]]
 file = "mods/rhino.pw.toml"
 hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
 metafile = true
@@ -1136,11 +1146,6 @@ metafile = true
 [[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "e9f37eb4b771b2eaf99452bfd94c1b202f2a2bc057d41bde404eea02ac76a8c4"
-metafile = true
-
-[[files]]
-file = "mods/tectonic.pw.toml"
-hash = "dd46fad79cf33a00123be0a74c73581da72cd98503ef23822a624a08f4b10ff2"
 metafile = true
 
 [[files]]
